@@ -37,8 +37,8 @@ after the wrong competitors, and fixing it at that point costs one message.
 Each one verifies its own quotations before reporting, so a paraphrase is fixed by the
 researcher that wrote it rather than surviving into the dossier.
 
-**Then the results are merged** into the three files, and the whole thing goes through a
-nine-rule gate before you see it.
+**Then the results are merged** into the three files, and the whole thing goes through an
+eleven-rule gate before you see it.
 
 To go further on one area afterwards, name it: `more on competitors`, `more on the
 founders`. That re-dispatches the one researcher.

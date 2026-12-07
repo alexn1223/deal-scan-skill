@@ -179,7 +179,7 @@ def verify_source(src, cache):
 
     if err:
         return {"outcome": "unreachable", "detail": err}
-    if looks_blocked(status, text):
+    if status in BLOCK_STATUS:
         return {"outcome": "blocked", "status": status,
                 "detail": "bot protection, paywall or login wall"}
     if status and status >= 400:
@@ -195,11 +195,18 @@ def verify_source(src, cache):
     if want.lower() in page.lower():
         result = {"outcome": "verified", "status": status, "chars": fp["len"],
                   "body": "markup" if markup else "data"}
-    if spa:
-        result["liveness"] = ("undetermined — client-rendered host serves one "
-                              "shell for every path, so a dead sub-path cannot "
-                              "be distinguished from a live one")
-    return result
+        if spa:
+            result["liveness"] = ("undetermined — client-rendered host serves one "
+                                  "shell for every path, so a dead sub-path cannot "
+                                  "be distinguished from a live one")
+        return result
+
+    # Content markers are checked only once the quote is known to be absent. A live
+    # page that loads a reCAPTCHA script carries the word "captcha" in its head, and
+    # checking markers first marked such pages blocked even with the quote on them.
+    if looks_blocked(status, text):
+        return {"outcome": "blocked", "status": status,
+                "detail": "bot protection, paywall or login wall"}
 
     # Quote absent. Report the longest prefix that IS present, to show how far it got.
     best = 0

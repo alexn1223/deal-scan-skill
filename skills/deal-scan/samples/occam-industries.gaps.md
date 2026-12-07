@@ -1,4 +1,4 @@
-# Could not find — Occam Industries
+# Could not find: Occam Industries
 
 Three kinds, and they are not the same thing. `not-found` means searched with no match. `blocked` means the source exists and could not be reached. `not-checkable` means no public source of this kind exists for this jurisdiction.
 
@@ -28,7 +28,7 @@ Searched: https://www.linkedin.com/in/guiamwainwright/; https://uk.linkedin.com/
 
 Searched: https://www.linkedin.com/company/occam-industries.
 
-**Guy Walker LinkedIn profile — appears to be a separate, more recently joined Occam Industries hire (distinct from CEO Gui Wainwright); his exact title/role and prior employer history could not be independently confirmed**
+**Guy Walker LinkedIn profile — a person other than CEO Gui Wainwright, listed with Occam Industries; his exact title/role and prior employer history could not be independently confirmed**
 
 Searched: https://www.linkedin.com/in/guywalkerit/; https://uk.linkedin.com/in/guywalkerit.
 
@@ -46,7 +46,7 @@ Searched: https://www.linkedin.com/posts/xinterra_we-are-proud-of-our-co-founder
 
 **Fortune Business Insights and Grand View Research market-size pages for counter-UAS / drone software**
 
-Searched: fortunebusinessinsights.com/counter-uas-market-111906 (Cloudflare 'Just a moment...' challenge page returned); grandviewresearch.com/industry-analysis/drone-software-market-report (Cloudflare 'Just a moment...' challenge page returned).
+Searched: fortunebusinessinsights.com/counter-uas-market-111906 (a Cloudflare challenge page was returned); grandviewresearch.com/industry-analysis/drone-software-market-report (a Cloudflare challenge page was returned).
 
 **Swarmer's own site self-description (swarmer.com)**
 
@@ -60,7 +60,7 @@ Searched: No automated lookup performed within session; EUIPO eSearch requires a
 
 **Whois/RDAP registrant identity for occam.industries (name/org/contact) beyond dates and nameservers**
 
-Searched: https://rdap.identitydigital.services/rdap/domain/occam.industries (registrant fields redacted per standard privacy/GDPR redaction in RDAP response).
+Searched: https://rdap.identitydigital.services/rdap/domain/occam.industries (registrant fields redacted under GDPR privacy redaction in the RDAP response).
 
 **Occam Industries headcount as stated directly on occam.industries website (site is JS-rendered and could not be scraped via WebFetch)**
 
@@ -76,11 +76,11 @@ Searched: https://occam.industries/ via curl (text is genuinely present in the r
 
 **Brave1's own site/channels (brave1.gov.ua, catalog.brave1.gov.ua, my.brave1.gov.ua) independently stating Occam was cleared for integration testing**
 
-Searched: brave1.gov.ua/en and brave1.gov.ua news listings (no Occam mention found via curl/grep); catalog.brave1.gov.ua (public catalog requires Diia authorization; closed catalog requires military Delta-system verification, so cannot be checked directly); web search for site:brave1.gov.ua Occam and catalog.brave1.gov.ua Occam (no direct hits; only third-party press repeating the claim, plus a press-quoted statement from Brave1 CEO Andrii Hrytseniuk, captured as pr13).
+Searched: brave1.gov.ua/en and brave1.gov.ua news listings (no Occam mention found via curl/grep); catalog.brave1.gov.ua (public catalog requires Diia authorization; closed catalog requires military Delta-system verification, so cannot be checked directly); web search for site:brave1.gov.ua Occam and catalog.brave1.gov.ua Occam (no direct hits; third-party press repeating the claim, and nothing else, plus a press-quoted statement from Brave1 CEO Andrii Hrytseniuk, captured as pr13).
 
 **Occam Industries' own site (occam.industries) as a directly fetchable citation**
 
-Searched: occam.industries is a client-rendered single-page app that serves an identical static HTML shell (with meta description tags) for every path, including nonexistent ones, so the automated fetch-verify control probe cannot distinguish the real page from a soft-404 and every direct citation of it fails verification; web.archive.org snapshots of occam.industries (5 captures, Mar-Jun 2026) are also unrendered SPA shells; their static meta description at the time read only 'Autonomy Simplified', an earlier, thinner tagline than the site's current live meta description ('Occam Industries — European defence technology. Tactical autonomy, machine vision, and scalable operational capability. Sole European supplier to the Ukrainian front line.', confirmed present in the live HTML source via direct curl but not independently verifiable through fetch_verify.py); used eu-startups.com's verbatim quotation of Occam's own product description ('a retrofit computer vision-enabled autopilot designed specifically for FPV drones', attributed to the company) as the verifiable stand-in for the target's self-description in every ring claim below.
+Searched: occam.industries is a client-rendered single-page app that serves an identical static HTML shell (with meta description tags) for every path, including nonexistent ones, so the automated fetch-verify control probe cannot distinguish the real page from a soft-404 and every direct citation of it fails verification; web.archive.org snapshots of occam.industries (5 captures, Mar-Jun 2026) are also unrendered SPA shells; their static meta description at the time read 'Autonomy Simplified', an earlier tagline, different from the site's current live meta description ('Occam Industries — European defence technology. Tactical autonomy, machine vision, and scalable operational capability. Sole European supplier to the Ukrainian front line.', confirmed present in the live HTML source via direct curl but not independently verifiable through fetch_verify.py); used eu-startups.com's verbatim quotation of Occam's own product description ('a retrofit computer vision-enabled autopilot designed specifically for FPV drones', attributed to the company) as the verifiable stand-in for the target's self-description in every ring claim below.
 
 **Full country-served lists and headcount/pricing signals for ring-1 and ring-2 competitors beyond what appears in the cited self-descriptions and funding press**
 
@@ -88,7 +88,7 @@ Searched: ModalAI (US-manufactured, sells globally per its own description) and 
 
 ## not-found
 
-**Antler's own portfolio directory page listing Occam Industries as a portfolio company (searched the general portfolio listing and a search-parameterised URL; only Antler's blog, not the portfolio grid itself, could be confirmed)**
+**Antler's own portfolio directory page listing Occam Industries as a portfolio company (searched the general portfolio listing and a search-parameterised URL; Antler's blog, not the portfolio grid itself, could be confirmed)**
 
 Searched: https://www.antler.co/portfolio; https://www.antler.co/portfolio?search=occam.
 
@@ -110,7 +110,7 @@ Searched: occam.industries site and JS bundle; press coverage (eu-startups, itke
 
 **Named commercial or government customers with the counterparty's own site confirming a relationship with Occam Industries**
 
-Searched: occam.industries site and JS bundle (no logos/customer names found); press coverage of the €3M pre-seed round (only investors and Brave1 named; 'European defence primes' and 'selected Ukrainian manufacturers' referenced but not named).
+Searched: occam.industries site and JS bundle (no logos/customer names found); press coverage of the €3M pre-seed round (investors and Brave1 named, nothing else; 'European defence primes' and 'selected Ukrainian manufacturers' referenced but not named).
 
 **Occam Industries GitHub repository activity, licences, last commit**
 

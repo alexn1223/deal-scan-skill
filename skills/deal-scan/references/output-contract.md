@@ -37,32 +37,40 @@ The disclaimer section is exempt from both, and is reproduced verbatim from
 
 ## Section order
 
-1. **Header** — target, branch, tier, date, fetch count
-2. **Identity & funding**
-3. **Cross-checks** — claims confirmed or contradicted by a `primary-third` source
-4. **People**
-5. **Digital footprint**
-6. **Traction**
-7. **Market**
-8. **Operating scope** — the field and the countries, labelled as the scan's working definition
-9. **Competitors**
-10. **Web3** — present only on the web3 branch
-11. **Disagreements** — every claim with `conflict: true`, both sides shown
-12. **Could not find** — a pointer into `gaps.md`
-13. **Disclaimer** — verbatim
+As written by `scripts/render_dossier.py`:
+
+1. **Header** — target, date, finding and source counts
+2. **At a glance** — findings and sources per section, sources by class, number of
+   disagreements, gaps by kind, and a short *How to read this*. Counts only, no verdicts
+3. **Operating scope** — the field and the countries, labelled as the scan's working definition
+4. **Identity and filings**
+5. **Funding history**
+6. **People**
+7. **Product and traction**
+8. **Market**
+9. **Competitors** — three rings, each with its count
+10. **Digital footprint**
+11. **On-chain** — present only on the web3 branch
+12. **Disagreements** — every claim with `conflict: true`, its sources linked
+13. **Could not find** — a pointer into `gaps.md`
+14. **Run details** — branch, tier, timestamps, fetch count
+15. **Disclaimer** — verbatim
+16. **Credit line** — one line, the last line of the file
 
 A block that yielded nothing keeps its heading and carries gap entries. Dropping the
 heading hides the fact that nothing was found.
 
 ## How a claim renders
 
-    **<statement>** · `<source_class>`
-    > "<quote>" — [<domain>](<url>)
+    **<statement>**
+    `<source_class>` · `<source_class>`
+
+    > “<quote>” — [<domain>](<url>)
 
 A claim with several sources carries several quote lines. A claim with `conflict: true`
 renders under a "N sources disagree" label with every source shown and no resolution.
 
-## The ten rules
+## The eleven rules
 
 | Rule | Requirement |
 |---|---|
@@ -76,6 +84,7 @@ renders under a "N sources disagree" label with every source shown and no resolu
 | R8 | The disclaimer section is present |
 | R9 | Every competitor claim carries a ring of 1, 2 or 3, and ring 3 is not empty |
 | R10 | A quotation inside a `statement` also appears in one of that claim's own sources |
+| R11 | The credit line is the last line of the dossier, and Fish Network is named nowhere else in skill-authored text |
 
 R10 exists because the ban lists exempt quotations, and a quotation inside a statement is
 indistinguishable from the skill's own voice unless it can be traced. List C in

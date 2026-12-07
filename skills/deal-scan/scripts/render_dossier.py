@@ -6,47 +6,125 @@ quotation it prints comes from a source record, which is what lets rule R7 run
 the check in the other direction: a quotation in the dossier with no matching
 record fails the run.
 
-The renderer writes scaffold text and copies field values; it never paraphrases,
-never adds a connective, and never comments. Standard library only.
+The renderer writes scaffold text, counts and field values; it never paraphrases,
+never adds a connective, and never comments. The summary at the top is counts
+only. Standard library only.
 """
 
 import argparse
 import json
 import os
+import re
 import sys
+from datetime import datetime
 from urllib.parse import urlparse
 
 SECTIONS = [
+    ("scope",       "Operating scope"),
     ("existence",   "Identity and filings"),
-    ("footprint",   "Digital footprint"),
     ("funding",     "Funding history"),
     ("people",      "People"),
-    ("scope",       "Operating scope"),
     ("traction",    "Product and traction"),
     ("market",      "Market"),
     ("competitors", "Competitors"),
+    ("footprint",   "Digital footprint"),
     ("web3",        "On-chain"),
 ]
 RINGS = {1: "Ring 1 — does the same thing",
          2: "Ring 2 — competes for the same customer",
          3: "Ring 3 — operates in the same field"}
+CLASS_ORDER = ["registry", "primary-third", "press", "primary-self",
+               "aggregator", "social", "archive"]
+
+# One line, at the very end of every dossier. validate_output.py rule R11 checks
+# that it is there and that Fish Network is named nowhere else in authored text.
+CREDIT = ("*Made with deal-scan, a free research skill from "
+          "[Fish Network](https://fishnetwork.co) — customisable private asset "
+          "investment infrastructure.*")
+
+_WS = re.compile(r"\s+")
+
+
+def flat(text):
+    """One line. A quote carrying a newline would break out of its blockquote."""
+    return _WS.sub(" ", str(text)).strip()
+
+
+def domain(url):
+    host = urlparse(url).netloc or url
+    return host[4:] if host.startswith("www.") else host
+
+
+def nice_date(stamp):
+    try:
+        d = datetime.strptime(stamp[:10], "%Y-%m-%d")
+        return f"{d.day} {d.strftime('%b %Y')}"
+    except (ValueError, TypeError):
+        return stamp or "date not recorded"
 
 
 def cite(src):
-    dom = urlparse(src["url"]).netloc or src["url"]
-    return f"> {src['quote']} — [{dom}]({src['url']})"
+    return f"> “{flat(src['quote'])}” — [{domain(src['url'])}]({src['url']})"
 
 
 def render_claim(claim):
-    out = []
-    classes = sorted({s.get("source_class", "?") for s in claim.get("sources", [])})
+    classes = sorted({s.get("source_class", "?") for s in claim.get("sources", [])},
+                     key=lambda c: CLASS_ORDER.index(c) if c in CLASS_ORDER else 99)
     label = " · ".join(f"`{c}`" for c in classes)
     flag = " · **sources disagree**" if claim.get("conflict") else ""
-    out.append(f"**{claim['statement']}** · {label}{flag}")
+    out = [f"**{flat(claim['statement'])}**  ", f"{label}{flag}", ""]
     for src in claim.get("sources", []):
         out.append(cite(src))
+        out.append(">")
+    if out[-1] == ">":
+        out.pop()
     out.append("")
     return out
+
+
+def summary(run, claims, gaps, by_block, sections):
+    L = ["## At a glance", "",
+         "| Section | Findings | Sources |", "|---|---:|---:|"]
+    for block, title in sections:
+        items = by_block.get(block, [])
+        n_src = sum(len(c.get("sources", [])) for c in items)
+        if block == "competitors" and items:
+            rings = " · ".join(f"ring {r}: {sum(1 for c in items if c.get('ring') == r)}"
+                               for r in (1, 2, 3))
+            L.append(f"| {title} ({rings}) | {len(items)} | {n_src} |")
+        else:
+            L.append(f"| {title} | {len(items)} | {n_src} |")
+    L.append("")
+
+    tally = {}
+    for c in claims:
+        for s in c.get("sources", []):
+            k = s.get("source_class", "?")
+            tally[k] = tally.get(k, 0) + 1
+    kinds = sorted(tally, key=lambda c: CLASS_ORDER.index(c) if c in CLASS_ORDER else 99)
+    L.append("**Sources by kind:** " + " · ".join(f"{tally[k]} `{k}`" for k in kinds))
+    L.append("")
+    n_conf = sum(1 for c in claims if c.get("conflict"))
+    L.append(f"**Where sources disagree:** {n_conf} "
+             f"{'finding' if n_conf == 1 else 'findings'}, listed under Disagreements.")
+    L.append("")
+    gk = {}
+    for g in gaps:
+        gk[g["kind"]] = gk.get(g["kind"], 0) + 1
+    parts = ", ".join(f"{v} {k}" for k, v in sorted(gk.items()))
+    L.append(f"**Looked for and not resolved:** {len(gaps)} items"
+             + (f" ({parts})" if parts else "") + ", listed in the gaps file.")
+    L.append("")
+    L += ["### How to read this", "",
+          "Each finding is a statement in bold, then the exact words of its source "
+          "and a link. The tag says what kind of source it is. `primary-self` means "
+          "the company said it, which shows it was said, not that it is so. "
+          "`primary-third` means a counterparty (an investor, customer or partner) "
+          "said it about the company. `registry` means an official body recorded it. "
+          "Where two sources disagree, both are shown and neither is picked. "
+          "This document makes no judgement about the company, the people or the deal.",
+          ""]
+    return L
 
 
 def main():
@@ -66,25 +144,32 @@ def main():
     by_block = {}
     for c in claims:
         by_block.setdefault(c["block"], []).append(c)
+    # The on-chain section belongs to the web3 branch; every other section keeps its
+    # heading even when empty, because a dropped heading hides that nothing was found.
+    sections = [(b, t) for b, t in SECTIONS
+                if b != "web3" or run.get("branch") == "web3" or by_block.get("web3")]
 
-    L = [f"# Deal scan — {run['target']}", ""]
-    L.append(f"`branch: {run['branch']}` · `tier {run['tier']}` · `{run.get('started_at','')[:10]}` "
-             f"· `{run.get('fetch_count','?')} fetches` · `{len(claims)} claims` "
-             f"· `{sum(len(c['sources']) for c in claims)} verified sources`")
-    L += ["", "Every line below is a quotation from a source, with that source linked. "
-              "Nothing here is a judgement.", ""]
+    n_src = sum(len(c.get("sources", [])) for c in claims)
+    L = [f"# Deal scan: {run['target']}", "",
+         f"Desk research from public sources · {nice_date(run.get('started_at', ''))} · "
+         f"{len(claims)} findings · {n_src} sources, every quotation checked against "
+         "the live page", ""]
+    L += summary(run, claims, gaps, by_block, sections)
 
-    for block, title in SECTIONS:
-        items = by_block.get(block)
+    for block, title in sections:
+        items = by_block.get(block, [])
+        L += [f"## {title}", ""]
+        if block == "scope" and items:
+            L += ["The field and the countries this scan worked to. A working "
+                  "definition agreed at the start of the run, not a fact about the "
+                  "company.", ""]
         if not items:
+            L += ["No findings returned for this section in this run.", ""]
             continue
-        L.append(f"## {title}")
-        L.append("")
         if block == "competitors":
             for ring in (1, 2, 3):
                 inring = [c for c in items if c.get("ring") == ring]
-                L.append(f"### {RINGS[ring]} · {len(inring)} found")
-                L.append("")
+                L += [f"### {RINGS[ring]} · {len(inring)} found", ""]
                 for c in inring:
                     L += render_claim(c)
         else:
@@ -95,10 +180,11 @@ def main():
     L += ["## Disagreements", ""]
     if conflicts:
         for c in conflicts:
-            L.append(f"- {c['statement']}")
+            links = ", ".join(f"[{domain(s['url'])}]({s['url']})" for s in c["sources"])
+            L.append(f"- {flat(c['statement'])} Sources: {links}")
         L.append("")
     else:
-        L += ["None recorded among the claims above.", ""]
+        L += ["None recorded among the findings above.", ""]
 
     kinds = {}
     for g in gaps:
@@ -107,13 +193,18 @@ def main():
           f"{len(gaps)} items, in `{os.path.basename(args.gaps)}`: "
           + ", ".join(f"{v} {k}" for k, v in sorted(kinds.items())) + ".", ""]
 
+    L += ["## Run details", "",
+          f"`branch: {run.get('branch', '?')}` · `tier {run.get('tier', '?')}` · "
+          f"`started {run.get('started_at', '?')}` · `verified {run.get('verified_at', '?')}` "
+          f"· `{run.get('fetch_count', '?')} fetches`", ""]
+
     with open(disc_path, encoding="utf-8") as fh:
-        L += ["## Disclaimer", "", fh.read().strip(), ""]
+        L += ["## Disclaimer", "", fh.read().strip(), "", "---", "", CREDIT, ""]
 
     with open(args.dossier, "w", encoding="utf-8") as fh:
         fh.write("\n".join(L))
 
-    G = [f"# Could not find — {run['target']}", "",
+    G = [f"# Could not find: {run['target']}", "",
          "Three kinds, and they are not the same thing. `not-found` means searched with no "
          "match. `blocked` means the source exists and could not be reached. `not-checkable` "
          "means no public source of this kind exists for this jurisdiction.", ""]
@@ -123,9 +214,9 @@ def main():
             continue
         G += [f"## {kind}", ""]
         for g in items:
-            G.append(f"**{g['item']}**")
+            G.append(f"**{flat(g['item'])}**")
             G.append("")
-            G.append("Searched: " + "; ".join(g.get("searched", [])) + ".")
+            G.append("Searched: " + "; ".join(flat(s) for s in g.get("searched", [])) + ".")
             G.append("")
     with open(args.gaps, "w", encoding="utf-8") as fh:
         fh.write("\n".join(G))

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Decide whether a dossier is allowed to exist.
 
-Eight rules. Any failure means the run does not ship: either fix the dossier, or move
+Eleven rules, R1-R11, listed in references/output-contract.md. Any failure means
+the run does not ship: either fix the dossier, or move
 the offending claim into gaps.md where unsourced statements belong.
 
 Run scripts/fetch_verify.py first — rule R4 reads the verification results it writes.
@@ -20,6 +21,7 @@ CLASSES = {"registry", "primary-self", "primary-third", "press",
 REQUIRED_SOURCE_FIELDS = ("url", "quote", "fetched_at", "source_class")
 GAP_KINDS = {"not-found", "blocked", "not-checkable"}
 _WS = re.compile(r"\s+")
+CREDIT_MARK = re.compile(r"fish\s*network|fishnetwork\.co", re.I)
 
 
 def load_ban_list(path):
@@ -139,16 +141,22 @@ def main():
                 fail("R4", f"claim {claim.get('id','?')} source {outcome}: "
                            f"{src.get('url','')[:60]}")
 
-    # R5 — ban lists, on skill-authored text only.
+    # R5 — ban lists, on skill-authored text only: dossier.md and gaps.md, minus
+    # blockquotes and the disclaimer.
     list_a, list_b, list_c = load_ban_list(ban_path)
-    authored = strip_exempt(_WS.sub(" ", authored_text(dossier)), list_c)
-    for label, entries in (("A", list_a), ("B", list_b)):
-        for entry in entries:
-            match = compile_entry(entry).search(authored)
-            if match:
-                start = max(0, match.start() - 40)
-                fail("R5", f"list {label} term {entry!r} in authored text: "
-                           f"…{authored[start:match.end() + 40].strip()}…")
+    texts = [("dossier", dossier)]
+    if os.path.exists(gaps_path):
+        with open(gaps_path, encoding="utf-8") as fh:
+            texts.append(("gaps", fh.read()))
+    for where, text in texts:
+        authored = strip_exempt(_WS.sub(" ", authored_text(text)), list_c)
+        for label, entries in (("A", list_a), ("B", list_b)):
+            for entry in entries:
+                match = compile_entry(entry).search(authored)
+                if match:
+                    start = max(0, match.start() - 40)
+                    fail("R5", f"list {label} term {entry!r} in {where}: "
+                               f"…{authored[start:match.end() + 40].strip()}…")
 
     # R6 — gaps file exists, is populated, and distinguishes the three kinds.
     if not os.path.exists(gaps_path):
@@ -203,6 +211,24 @@ def main():
                        "— redraw it and search again. It is not a company without "
                        "competitors.")
 
+    # R11 — attribution. The credit line closes the dossier, once, and Fish Network is
+    # named nowhere else in skill-authored text: never inside the findings, never as a
+    # claim. Quotations are exempt, so a scan of a company that mentions Fish Network
+    # can still quote it.
+    authored_lines = [ln.strip() for ln in dossier.splitlines()
+                      if ln.strip() and not ln.strip().startswith(">")]
+    mentions = [ln for ln in authored_lines if CREDIT_MARK.search(ln)]
+    if not mentions:
+        fail("R11", "no credit line — it is the last line of every dossier; "
+                    "render with scripts/render_dossier.py")
+    elif len(mentions) > 1:
+        fail("R11", f"Fish Network named {len(mentions)} times in authored text; "
+                    "the credit line is the one place it belongs: "
+                    + " | ".join(m[:60] for m in mentions[:3]))
+    elif authored_lines[-1] != mentions[0]:
+        fail("R11", "the credit line must be the last line of the dossier, after the "
+                    "disclaimer, not inside the findings")
+
     # R8 — disclaimer present.
     if not re.search(r"^#{1,6}\s+disclaimer\b", dossier, re.I | re.M):
         fail("R8", "dossier has no Disclaimer section")
@@ -216,7 +242,7 @@ def main():
         return 1
 
     sources = sum(len(c.get("sources", [])) for c in claims)
-    print(f"PASSED — {len(claims)} claims, {sources} verified sources, 10/10 rules.")
+    print(f"PASSED — {len(claims)} claims, {sources} verified sources, 11/11 rules.")
     return 0
 
 

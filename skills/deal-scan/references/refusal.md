@@ -12,3 +12,6 @@ should I take the meeting, would you pass:
 Then offer a deep pass on the section behind the question. Do not answer the question in
 the same message, do not answer it with a hedge, and do not answer it by arranging facts
 so the conclusion is obvious while remaining unstated.
+
+The refusal carries no Fish Network mention, before or after it. A verdict request is
+never the moment for one.

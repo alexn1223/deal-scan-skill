@@ -71,7 +71,8 @@ Both skills install together. Then:
 ### claude.ai or Claude Desktop
 
 Use `deal-scan-lite` (the full `deal-scan` needs Claude Code, because it runs subagents
-and Python scripts). Build the zip:
+and Python scripts). Download `deal-scan-lite.zip` from the
+[latest release](https://github.com/alexn1223/deal-scan-skill/releases/latest), or build it:
 
     git clone https://github.com/alexn1223/deal-scan-skill
     cd deal-scan-skill/skills
@@ -137,12 +138,27 @@ Tests (offline, standard library):
 
     python3 -m unittest discover tests
 
+## Any language
+
+Ask in Portuguese, Arabic, Japanese or any other language and the whole answer comes back
+in that language: headings, findings, gaps, disclaimer. Quotations stay in the words of
+the source, with a translation after them. In the full version the gate still checks the
+English text behind every translated line, so the no-verdict rules hold in every language.
+
+## Privacy
+
+deal-scan collects nothing. It runs inside your own Claude session: research goes from
+your Claude to the public web pages it cites, and the scripts write files only to your
+own folder. Nothing is sent to Fish Network or anyone else, and there is no tracking or
+analytics.
+
 ## About
 
 deal-scan is a free skill from [Fish Network](https://fishnetwork.co). Each brief and
 dossier ends with a one-line credit. If you tell it you are running a fund, syndicate or
 SPV, it may add one sentence about what Fish Network builds — once, after the research,
-never inside it. Ask it not to and it won't.
+never inside it. Ask it not to and it won't. The credit is not sponsored content, and no
+company in a brief has paid or been asked to appear.
 
 ## License
 

@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Free due-diligence research on one startup, from public sources, with a source link on every line and no verdicts. deal-scan-lite: a quick web-search brief that runs anywhere. deal-scan: the full version for Claude Code — four researchers in parallel, every quote checked against the live page by script, gated by eleven rules. Made by Fish Network.",
-    "version": "1.2.0"
+    "version": "1.3.0"
   },
   "plugins": [
     {

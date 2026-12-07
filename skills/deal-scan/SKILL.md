@@ -134,12 +134,18 @@ and checked, and the translation sits beside it:
      Set `"language"` to the language code (`pt`, `ar`, `ru`, `ja` …) and translate
      every value, including the full disclaimer and the credit line. Keep every
      `{placeholder}`, every backticked tag, and `[Fish Network](https://fishnetwork.co)`
-     exactly as they are: the name stays in Latin script and keeps its link. Write the
-     count templates so the number needs no grammatical agreement ("Fontes: {n}"). The
-     renderer refuses a file with a key missing, an unknown key, a changed placeholder,
-     or a credit without that link.
+     exactly as they are: the name stays in Latin script and keeps its link. The names
+     deal-scan and Fish Network are not translated; every other word is. Use a plain
+     language code (`pt`, not `pt-BR`), and keep one variant of the language throughout.
+     Write the count templates so the number needs no grammatical agreement
+     ("Fontes: {n}"); placeholders may move within a template, and the `_one` and
+     `_other` forms may be the same text. The renderer refuses a file with a key
+     missing, an unknown key, a placeholder added or dropped, or a credit without that
+     link.
   2. Give every claim a `statement_local` and every gap an `item_local`, plus
      `searched_local` where `searched` holds words rather than only names and URLs.
+     `searched_local` replaces the whole `searched` list, so copy the name-only entries
+     into it as they are.
 - **A `statement_local` is a faithful translation of its `statement`, and nothing
   more.** It adds no word, judgement, emphasis or hedge the English does not carry and
   drops nothing the English has. Copy every number as written (`$40M`, `2024`); the

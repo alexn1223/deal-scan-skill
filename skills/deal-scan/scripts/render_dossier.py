@@ -105,6 +105,8 @@ LABELS = {
     "could_not_find": "Could not find",
     "could_not_find_line": "{n} items, in `{file}`: {kinds}.",
     "run_details": "Run details",
+    "run_line": ("`branch: {branch}` · `tier {tier}` · `started {started}` · "
+                 "`verified {verified}` · `{fetches} fetches`"),
     "disclaimer_heading": "Disclaimer",
     "disclaimer": None,   # None: read references/disclaimer.md (or --disclaimer)
     "credit": CREDIT,
@@ -193,7 +195,7 @@ def statement(claim, local):
 def kind_name(kind, lab):
     """A gap kind in the reader's language, keeping the machine tag when translated."""
     name = lab["gap_kinds"][kind]
-    return kind if name == kind else f"{name} (`{kind}`)"
+    return kind if name == kind else f"{name} `{kind}`"
 
 
 def kind_counts(gaps, lab):
@@ -339,9 +341,10 @@ def main():
                                             kinds=kind_counts(gaps, lab)), ""]
 
     L += [f"## {lab['run_details']}", "",
-          f"`branch: {run.get('branch', '?')}` · `tier {run.get('tier', '?')}` · "
-          f"`started {run.get('started_at', '?')}` · `verified {run.get('verified_at', '?')}` "
-          f"· `{run.get('fetch_count', '?')} fetches`", ""]
+          lab["run_line"].format(branch=run.get("branch", "?"), tier=run.get("tier", "?"),
+                                 started=run.get("started_at", "?"),
+                                 verified=run.get("verified_at", "?"),
+                                 fetches=run.get("fetch_count", "?")), ""]
 
     L += [f"## {lab['disclaimer_heading']}", "", disclaimer, "", "---", "",
           lab["credit"], ""]

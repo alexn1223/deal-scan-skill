@@ -46,6 +46,7 @@
   "could_not_find": "Não encontrado",
   "could_not_find_line": "itens: {n}, em `{file}`: {kinds}.",
   "run_details": "Detalhes da execução",
+  "run_line": "`branch: {branch}` · `nível {tier}` · `início {started}` · `verificado {verified}` · `pedidos: {fetches}`",
   "disclaimer_heading": "Aviso legal",
   "disclaimer": "Esta é uma pesquisa documental feita a partir de fontes públicas num único momento. Não é uma due diligence jurídica, nem uma auditoria, nem uma verificação de antecedentes, nem uma verificação de crédito ou KYC, nem aconselhamento de investimento.\n\nCada linha deste dossiê é uma citação de uma fonte, com essa fonte ligada. Verificou-se que as citações constavam desses URLs nos momentos de recolha registados nos metadados da execução. Nada aqui é um juízo sobre a empresa, as pessoas, o mercado ou a oportunidade, e nada aqui deve ser lido como tal.\n\nAs fontes desatualizam-se, as páginas mudam, e a ausência nas fontes pesquisadas não é prova de que algo não existe. Tudo o que pesar numa decisão deve ser confirmado com a empresa, com um advogado ou com a autoridade emissora antes de essa decisão ser tomada.",
   "credit": "*Feito com deal-scan, uma skill de pesquisa gratuita da [Fish Network](https://fishnetwork.co) — infraestrutura personalizável de investimento em ativos privados.*",

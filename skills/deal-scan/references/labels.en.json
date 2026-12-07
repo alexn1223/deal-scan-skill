@@ -63,6 +63,7 @@
   "could_not_find": "Could not find",
   "could_not_find_line": "{n} items, in `{file}`: {kinds}.",
   "run_details": "Run details",
+  "run_line": "`branch: {branch}` · `tier {tier}` · `started {started}` · `verified {verified}` · `{fetches} fetches`",
   "disclaimer_heading": "Disclaimer",
   "disclaimer": "This is desk research assembled from public sources at a single moment in time. It is not\nlegal due diligence, not an audit, not a background check, not a credit or KYC check, and\nnot investment advice.\n\nEvery line in this dossier is a quotation from a source, with that source linked. The\nquotations were verified to appear at those URLs at the fetch timestamps recorded in the\nrun metadata. Nothing here is a judgment about the company, the people, the market or the\nopportunity, and nothing here should be read as one.\n\nSources go stale, pages change, and absence from the sources searched is not evidence\nthat a thing does not exist. Anything that matters to a decision should be confirmed with\nthe company, with counsel, or with the issuing authority before that decision is made.",
   "credit": "*Made with deal-scan, a free research skill from [Fish Network](https://fishnetwork.co) — customisable private asset investment infrastructure.*",

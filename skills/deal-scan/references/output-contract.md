@@ -34,7 +34,8 @@ quoting it is reporting, not asserting. The skill using the same word in its own
 a verdict, and fails.
 
 The disclaimer section is exempt from both, and is reproduced verbatim from
-`references/disclaimer.md`.
+`references/disclaimer.md`, or, in another language, from the faithful translation
+in `labels.json`.
 
 ## Language
 

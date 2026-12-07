@@ -385,12 +385,12 @@ class Localised(unittest.TestCase):
         text, gaps = self.read(d), self.read(g)
         for english in ("## At a glance", "How to read this", "## Disclaimer",
                         "Made with deal-scan", "Trades as Obriy AI", "Identity and filings",
-                        "date not recorded", "Ring 1"):
+                        "date not recorded", "Ring 1", "fetches`", "`started "):
             self.assertNotIn(english, text)
         for pt in ("## Visão geral", "## Aviso legal", "Opera com o nome Obriy AI.",
                    "Como ler este documento", "## Identidade e registos"):
             self.assertIn(pt, text)
-        self.assertIn("## não encontrado (`not-found`)", gaps)
+        self.assertIn("## não encontrado `not-found`", gaps)
         self.assertIn("**Data de registo do domínio obriy.ai**", gaps)
         self.assertNotIn("Domain registration date", gaps)
         lines = [ln for ln in text.splitlines() if ln.strip()]

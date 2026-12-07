@@ -152,8 +152,9 @@ def main():
         authored = strip_exempt(_WS.sub(" ", authored_text(text)), list_c)
         for label, entries in (("A", list_a), ("B", list_b)):
             for entry in entries:
-                match = compile_entry(entry).search(authored)
-                if match:
+                # Every hit, not just the first: reporting one at a time turns a
+                # gate run into a round of edit-and-rerun per occurrence.
+                for match in compile_entry(entry).finditer(authored):
                     start = max(0, match.start() - 40)
                     fail("R5", f"list {label} term {entry!r} in {where}: "
                                f"…{authored[start:match.end() + 40].strip()}…")

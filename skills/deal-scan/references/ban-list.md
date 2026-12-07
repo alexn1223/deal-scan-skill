@@ -152,4 +152,5 @@ statement of capital
 Major General
 Major Command
 key management personnel
+standard contractual clauses
 ```

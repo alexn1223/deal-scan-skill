@@ -211,6 +211,25 @@ class RenderAndGate(unittest.TestCase):
         self.assertEqual(r.returncode, 1)
         self.assertIn("in gaps", r.stdout)
 
+    def test_every_ban_hit_is_reported(self):
+        f, d, g = self.rendered("obriy-ai")
+        with open(g, "a", encoding="utf-8") as fh:
+            fh.write("\n**Page A lists only two names.**\n\n**Page B lists only one date.**\n")
+        r = self.gate(f, d, g)
+        self.assertEqual(r.stdout.count("term 'only' in gaps"), 2, r.stdout)
+
+    def test_standard_contractual_clauses_is_a_name_not_a_verdict(self):
+        # The EU Standard Contractual Clauses are a legal instrument; a DPA naming
+        # them failed R5 in a live run. Bare "standard" stays banned.
+        for line, code in (("**The DPA uses the EU Standard Contractual Clauses.**", 0),
+                           ("**The DPA uses standard terms.**", 1)):
+            with self.subTest(line=line):
+                f, d, g = self.rendered("obriy-ai")
+                with open(g, "a", encoding="utf-8") as fh:
+                    fh.write("\n" + line + "\n")
+                r = self.gate(f, d, g)
+                self.assertEqual(r.returncode, code, r.stdout)
+
     def test_quoting_fish_network_is_allowed(self):
         # A scan of a company whose sources mention Fish Network can still quote them.
         f, d, g = self.rendered("obriy-ai")

@@ -250,10 +250,6 @@ class RenderAndGate(unittest.TestCase):
             self.assertIsNone(validate.compile_entry(entry).search(render.CREDIT), entry)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class BriefPaths(unittest.TestCase):
     """A researcher has none of the conversation and runs in the user's directory, so
     every file a brief points at must be reachable from the brief alone."""
@@ -268,3 +264,294 @@ class BriefPaths(unittest.TestCase):
                 with self.subTest(ref=m.group(0)):
                     self.assertTrue(m.group(1).endswith("{skill_dir}/"),
                                     f"brief points at {m.group(0)!r} without {{skill_dir}}")
+
+
+FIXTURES = os.path.join(ROOT, "tests", "fixtures")
+PT_LABELS = os.path.join(FIXTURES, "labels.pt.json")
+
+# Portuguese for every claim and gap of the obriy-ai sample. Numbers are copied as
+# written in the English pivot, which rule R10 checks.
+PT_STATEMENTS = {
+    "c1": "Opera com o nome Obriy AI.",
+    "c2": "Ronda pré-seed de $500,000 da N1 Investment Company, noticiada em abril de 2026.",
+    "c3": "O investidor nomeado lista a empresa na sua própria página de portefólio.",
+    "c4": "Viacheslav Shestakovsky aparece com o título CEO & Co-founder.",
+    "c5": "Um piloto publicado com o programa GovTech Lab da Ucrânia e o Ministério da Justiça.",
+    "c6": "Estão publicados quatro estudos de caso. Nenhum deles nomeia o cliente.",
+    "c7": ("Um relatório de um fornecedor estima o mercado de agentes de apoio ao cliente "
+           "com IA em $2.5B em 2024, chegando a $53.3B em 2034."),
+}
+PT_GAPS = [
+    "Nome da entidade jurídica e número de registo EDRPOU",
+    "Data de registo do domínio obriy.ai",
+    "Títulos dos cofundadores Dmytro Nosach e Andrii Bobrov",
+    "Número de funcionários e preços",
+]
+
+
+class Localised(unittest.TestCase):
+    """Rendering in the user's language, and the gate on a non-English dossier."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def pt_findings(self, edit=None):
+        with open(os.path.join(SAMPLES, "obriy-ai.findings.json"), encoding="utf-8") as fh:
+            doc = json.load(fh)
+        for c in doc["claims"]:
+            c["statement_local"] = PT_STATEMENTS[c["id"]]
+        for g, item in zip(doc["gaps"], PT_GAPS):
+            g["item_local"] = item
+        if edit:
+            edit(doc)
+        f = os.path.join(self.tmp, "findings.json")
+        with open(f, "w", encoding="utf-8") as fh:
+            json.dump(doc, fh, ensure_ascii=False)
+        return f
+
+    def render(self, f, labels=PT_LABELS):
+        d = os.path.join(self.tmp, "dossier.md")
+        g = os.path.join(self.tmp, "gaps.md")
+        args = ["--findings", f, "--dossier", d, "--gaps", g]
+        if labels:
+            args += ["--labels", labels]
+        r = run_script("render_dossier.py", *args)
+        return r, d, g
+
+    def gate(self, f, d, g, labels=PT_LABELS):
+        args = ["--findings", f, "--dossier", d, "--gaps", g]
+        if labels:
+            args += ["--labels", labels]
+        return run_script("validate_output.py", *args)
+
+    def read(self, path):
+        with open(path, encoding="utf-8") as fh:
+            return fh.read()
+
+    def write_labels(self, **changes):
+        with open(PT_LABELS, encoding="utf-8") as fh:
+            lab = json.load(fh)
+        lab.update(changes)
+        path = os.path.join(self.tmp, "labels.json")
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(lab, fh, ensure_ascii=False)
+        return path
+
+    # -- English output does not move -------------------------------------------------
+
+    def test_no_labels_is_byte_identical_to_committed_samples(self):
+        for name in sorted(os.listdir(SAMPLES)):
+            if not name.endswith(".findings.json"):
+                continue
+            sample = name[: -len(".findings.json")]
+            with self.subTest(sample=sample):
+                d = os.path.join(self.tmp, sample + ".dossier.md")
+                g = os.path.join(self.tmp, sample + ".gaps.md")
+                r = run_script("render_dossier.py", "--findings",
+                               os.path.join(SAMPLES, name), "--dossier", d, "--gaps", g)
+                self.assertEqual(r.returncode, 0, r.stderr)
+                for ext, path in ((".dossier.md", d), (".gaps.md", g)):
+                    with open(os.path.join(SAMPLES, sample + ext), "rb") as a, \
+                            open(path, "rb") as b:
+                        self.assertEqual(a.read(), b.read(), sample + ext)
+
+    def test_english_labels_template_matches_builtin_table(self):
+        # references/labels.en.json is what the orchestrator translates; it must hold
+        # every key of the built-in table, with the same values.
+        path = os.path.join(SKILL, "references", "labels.en.json")
+        with open(path, encoding="utf-8") as fh:
+            lab = json.load(fh)
+        self.assertEqual(set(lab), set(render.LABELS))
+        for key, value in render.LABELS.items():
+            if key != "disclaimer":
+                self.assertEqual(lab[key], value, key)
+        with open(os.path.join(SKILL, "references", "disclaimer.md"), encoding="utf-8") as fh:
+            self.assertEqual(lab["disclaimer"], fh.read().strip())
+        r, d, g = self.render(os.path.join(SAMPLES, "obriy-ai.findings.json"), path)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(self.read(d).replace("`gaps.md`", "`obriy-ai.gaps.md`"),
+                         self.read(os.path.join(SAMPLES, "obriy-ai.dossier.md")))
+
+    # -- Portuguese render ------------------------------------------------------------
+
+    def test_portuguese_render_is_portuguese_and_passes(self):
+        f = self.pt_findings()
+        r, d, g = self.render(f)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(r.stderr, "")
+        text, gaps = self.read(d), self.read(g)
+        for english in ("## At a glance", "How to read this", "## Disclaimer",
+                        "Made with deal-scan", "Trades as Obriy AI", "Identity and filings",
+                        "date not recorded", "Ring 1"):
+            self.assertNotIn(english, text)
+        for pt in ("## Visão geral", "## Aviso legal", "Opera com o nome Obriy AI.",
+                   "Como ler este documento", "## Identidade e registos"):
+            self.assertIn(pt, text)
+        self.assertIn("## não encontrado (`not-found`)", gaps)
+        self.assertIn("**Data de registo do domínio obriy.ai**", gaps)
+        self.assertNotIn("Domain registration date", gaps)
+        lines = [ln for ln in text.splitlines() if ln.strip()]
+        with open(PT_LABELS, encoding="utf-8") as fh:
+            self.assertEqual(lines[-1], json.load(fh)["credit"])
+        # Quotations stay verbatim, in their own language.
+        self.assertIn("> “", text)
+        r = self.gate(f, d, g)
+        self.assertEqual(r.returncode, 0, r.stdout)
+        self.assertIn("11/11", r.stdout)
+
+    def test_portuguese_dossier_gated_without_labels_fails_r8(self):
+        f = self.pt_findings()
+        _, d, g = self.render(f)
+        r = self.gate(f, d, g, labels=None)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("R8", r.stdout)
+
+    def test_arabic_credit_and_heading_pass_r8_and_r11(self):
+        labels = self.write_labels(
+            language="ar", disclaimer_heading="إخلاء المسؤولية",
+            credit=("*صُنع باستخدام deal-scan، وهي مهارة بحث مجانية من "
+                    "[Fish Network](https://fishnetwork.co) — بنية تحتية قابلة للتخصيص "
+                    "للاستثمار في الأصول الخاصة.*"))
+        f = self.pt_findings()
+        r, d, g = self.render(f, labels)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        r = self.gate(f, d, g, labels)
+        self.assertEqual(r.returncode, 0, r.stdout)
+
+    # -- the no-verdict rule holds in another language -------------------------------
+
+    def test_verdict_in_english_pivot_is_caught(self):
+        # The reader never sees `statement`, but the gate still reads it.
+        def edit(doc):
+            doc["claims"][5]["statement"] = ("Only four case studies are published. "
+                                             "None of them names the client.")
+        f = self.pt_findings(edit)
+        _, d, g = self.render(f)
+        self.assertNotIn("Only four", self.read(d))
+        r = self.gate(f, d, g)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("term 'only' in findings.json claim c6 (English pivot)", r.stdout)
+
+    def test_verdict_in_english_gap_pivot_is_caught(self):
+        def edit(doc):
+            doc["gaps"][3]["item"] = "Headcount and pricing, which raises questions"
+        f = self.pt_findings(edit)
+        _, d, g = self.render(f)
+        r = self.gate(f, d, g)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("raises questions", r.stdout)
+
+    def test_untranslated_verdict_in_local_text_is_caught(self):
+        def edit(doc):
+            doc["claims"][0]["statement_local"] = "Opera com o nome Obriy AI, o leader do setor."
+        f = self.pt_findings(edit)
+        _, d, g = self.render(f)
+        r = self.gate(f, d, g)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("term 'leader' in dossier", r.stdout)
+
+    def test_pivot_must_be_english(self):
+        # A pivot in the local language's own script leaves the English lists blind.
+        def edit(doc):
+            doc["claims"][0]["statement"] = "Работает под названием Обрий."
+            doc["claims"][0]["statement_local"] = "Работает под названием Обрий."
+        f = self.pt_findings(edit)
+        _, d, g = self.render(f)
+        r = self.gate(f, d, g)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("claim c1 has local text but no English pivot", r.stdout)
+
+    def test_translation_must_keep_every_number(self):
+        def edit(doc):
+            doc["claims"][6]["statement_local"] = (
+                "Um relatório estima o mercado em $2.5B em 2024, chegando a $80B em 2034.")
+        f = self.pt_findings(edit)
+        _, d, g = self.render(f)
+        r = self.gate(f, d, g)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("claim c7: the number 53", r.stdout)
+
+    def test_untranslated_claim_fails_in_a_localised_run(self):
+        def edit(doc):
+            del doc["claims"][3]["statement_local"]
+            del doc["gaps"][0]["item_local"]
+        f = self.pt_findings(edit)
+        r, d, g = self.render(f)
+        self.assertIn("render in English", r.stderr)
+        r = self.gate(f, d, g)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("claim c4 has no statement_local", r.stdout)
+        self.assertIn("gap 0 has no item_local", r.stdout)
+
+    def test_number_formats_and_scripts_compare_equal(self):
+        self.assertIsNone(validate.numbers_kept("$1,200.5 in 2024", "1.200,5 $ em 2024"))
+        self.assertIsNone(validate.numbers_kept("raised $40M in 2021", "جمعت ٤٠ مليون دولار في ٢٠٢١"))
+        self.assertEqual(validate.numbers_kept("3 roles", "três vagas"), "3")
+
+    def test_quotation_in_local_statement_must_trace_to_sources(self):
+        def edit(doc):
+            doc["claims"][0]["statement_local"] = "A empresa diz ser «a melhor plataforma do país»."
+        f = self.pt_findings(edit)
+        _, d, g = self.render(f)
+        r = self.gate(f, d, g)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("in its statement_local", r.stdout)
+
+    def test_fish_network_inside_local_text_fails_r11(self):
+        def edit(doc):
+            doc["claims"][2]["statement_local"] += " A Fish Network ajuda a montar um SPV."
+        f = self.pt_findings(edit)
+        _, d, g = self.render(f)
+        r = self.gate(f, d, g)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("R11", r.stdout)
+
+    # -- the labels file is complete or refused --------------------------------------
+
+    def test_credit_without_latin_name_and_link_is_refused(self):
+        for credit in ("*Feito com deal-scan, da Fish Network.*",
+                       "*صُنع بواسطة [فيش نتورك](https://fishnetwork.co)*"):
+            with self.subTest(credit=credit):
+                r, _, _ = self.render(self.pt_findings(), self.write_labels(credit=credit))
+                self.assertNotEqual(r.returncode, 0)
+                self.assertIn("Latin script", r.stderr)
+
+    def test_gate_rejects_credit_without_link(self):
+        f = self.pt_findings()
+        _, d, g = self.render(f)
+        text = self.read(d).replace("[Fish Network](https://fishnetwork.co)", "Fish Network")
+        with open(d, "w", encoding="utf-8") as fh:
+            fh.write(text)
+        r = self.gate(f, d, g)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("Latin script", r.stdout)
+
+    def test_labels_with_missing_key_or_wrong_fields_are_refused(self):
+        with open(PT_LABELS, encoding="utf-8") as fh:
+            lab = json.load(fh)
+        del lab["at_a_glance"]
+        path = os.path.join(self.tmp, "short.json")
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(lab, fh)
+        r, _, _ = self.render(self.pt_findings(), path)
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("missing keys: at_a_glance", r.stderr)
+        r, _, _ = self.render(self.pt_findings(), self.write_labels(header="Pesquisa · {date}"))
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("header must use the fields", r.stderr)
+
+    def test_portuguese_labels_clear_the_ban_lists(self):
+        a, b, c = validate.load_ban_list(os.path.join(SKILL, "references", "ban-list.md"))
+        with open(PT_LABELS, encoding="utf-8") as fh:
+            lab = json.load(fh)
+        text = json.dumps({k: v for k, v in lab.items() if k != "disclaimer"},
+                          ensure_ascii=False)
+        for entry in a + b:
+            self.assertIsNone(validate.compile_entry(entry).search(text), entry)
+
+
+if __name__ == "__main__":
+    unittest.main()

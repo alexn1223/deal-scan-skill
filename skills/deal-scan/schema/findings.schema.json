@@ -30,7 +30,11 @@
           },
           "statement": {
             "type": "string",
-            "description": "What the sources say. Never a characterisation of it."
+            "description": "What the sources say. Never a characterisation of it. Always English: the gate's ban lists read this field."
+          },
+          "statement_local": {
+            "type": "string",
+            "description": "Optional. A faithful translation of statement into the user's language, rendered in its place when the labels file is not English. Adds nothing, drops nothing, keeps every number as written."
           },
           "ring": {
             "enum": [1, 2, 3],
@@ -80,12 +84,15 @@
         "type": "object",
         "required": ["item", "kind", "searched"],
         "properties": {
-          "item": {"type": "string"},
+          "item": {"type": "string", "description": "Always English; the gate reads it."},
+          "item_local": {"type": "string", "description": "Optional. Faithful translation of item."},
           "kind": {
             "enum": ["not-found", "blocked", "not-checkable"],
             "description": "not-found: searched, no match. blocked: exists, unreachable. not-checkable: no public source of this kind exists for this jurisdiction."
           },
-          "searched": {"type": "array", "items": {"type": "string"}}
+          "searched": {"type": "array", "items": {"type": "string"}},
+          "searched_local": {"type": "array", "items": {"type": "string"},
+                             "description": "Optional. searched, translated; names and URLs unchanged."}
         }
       }
     }

@@ -29,6 +29,10 @@ placeholder left in it is a brief that researches the wrong company.
 > paraphrase, tidy, translate or summarise it. Non-English quotes stay in their original
 > language.
 >
+> **Write in English** — every `statement`, gap `item` and `searched` entry — even if the
+> user, the company or the sources use another language. The ban lists that gate the run
+> read English; the orchestrator translates for the user afterwards.
+>
 > Give every source one class:
 > `registry` (an official body recorded it) · `primary-self` (the company said it — which
 > proves the claim was made, not that it is true) · `primary-third` (a counterparty said

@@ -9,6 +9,9 @@ should I take the meeting, would you pass:
 > about the company and will not manufacture one. If something in the dossier is thinly
 > sourced, say which part and I will go look for more.
 
+In another language, give a faithful translation of it in the language of the user's
+message; it adds nothing and softens nothing.
+
 Then offer a deep pass on the section behind the question. Do not answer the question in
 the same message, do not answer it with a hedge, and do not answer it by arranging facts
 so the conclusion is obvious while remaining unstated.

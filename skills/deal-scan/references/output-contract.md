@@ -17,6 +17,7 @@ carries `conflict: true` and both sides stand.
 | `dossier.md` | The readable document |
 | `findings.json` | The same content structured, per `schema/findings.schema.json` |
 | `gaps.md` | What could not be resolved, and where it was looked for |
+| `labels.json` | Only when the user wrote in a language other than English: every fixed string of the dossier, translated from `references/labels.en.json` |
 
 `findings.json` is the source of truth. `dossier.md` is a rendering of it, and rule R7
 enforces that: a quotation appearing in the dossier that is not in `findings.json` fails
@@ -35,9 +36,26 @@ a verdict, and fails.
 The disclaimer section is exempt from both, and is reproduced verbatim from
 `references/disclaimer.md`.
 
+## Language
+
+The dossier and `gaps.md` are written in the language of the user's request. With no
+labels file they are English, and byte-identical to the English renders in `samples/`.
+In any other language:
+
+- `labels.json` is `references/labels.en.json` with every value translated and
+  `"language"` set. It must keep every key, every `{placeholder}`, the backticked tags,
+  and `[Fish Network](https://fishnetwork.co)` in the credit line. `render_dossier.py`
+  refuses it otherwise.
+- `findings.json` keeps the English `statement`, gap `item` and `searched` that the
+  researchers returned, and adds `statement_local`, `item_local` and, where needed,
+  `searched_local`: faithful translations, rendered in place of the English. The gate
+  reads the English.
+- Quotations are never translated. They stay verbatim in the language of their source.
+- Both `render_dossier.py` and `validate_output.py` take `--labels labels.json`.
+
 ## Section order
 
-As written by `scripts/render_dossier.py`:
+As written by `scripts/render_dossier.py`, with the headings in the labels language:
 
 1. **Header** — target, date, finding and source counts
 2. **At a glance** — findings and sources per section, sources by class, number of
@@ -62,7 +80,7 @@ heading hides the fact that nothing was found.
 
 ## How a claim renders
 
-    **<statement>**
+    **<statement>**          (statement_local, in another language)
     `<source_class>` · `<source_class>`
 
     > “<quote>” — [<domain>](<url>)
@@ -78,13 +96,13 @@ renders under a "N sources disagree" label with every source shown and no resolu
 | R2 | Every source carries `url`, `quote`, `fetched_at`, `source_class` |
 | R3 | `source_class` is one of the seven in `references/source-classes.md` |
 | R4 | Every source verified by `fetch_verify.py` with outcome `verified` |
-| R5 | Neither ban list appears in skill-authored text |
+| R5 | Neither ban list appears in skill-authored text, nor in the English pivot (`statement`, gap `item` and `searched`) of anything carrying a `*_local` translation; that pivot must be present and in Latin script |
 | R6 | `gaps.md` exists, is populated, and labels entries `not-found` / `blocked` / `not-checkable` |
 | R7 | Every dossier quotation traces to a source in `findings.json` |
-| R8 | The disclaimer section is present |
+| R8 | The disclaimer section is present, under the heading `disclaimer_heading` from `--labels` when given |
 | R9 | Every competitor claim carries a ring of 1, 2 or 3, and ring 3 is not empty |
-| R10 | A quotation inside a `statement` also appears in one of that claim's own sources |
-| R11 | The credit line is the last line of the dossier, and Fish Network is named nowhere else in skill-authored text |
+| R10 | A quotation inside a `statement` or `statement_local` also appears in one of that claim's own sources; every number in a `statement` (or gap `item`) also appears in its `*_local` translation; and with a non-English `--labels`, every claim and gap carries one |
+| R11 | The credit line is the last line of the dossier, carries `[Fish Network](https://fishnetwork.co)` in any language, and Fish Network is named nowhere else in skill-authored text |
 
 R10 exists because the ban lists exempt quotations, and a quotation inside a statement is
 indistinguishable from the skill's own voice unless it can be traced. List C in
@@ -94,6 +112,15 @@ word, and are blanked out before either list runs.
 
 `scripts/render_dossier.py` writes `dossier.md` and `gaps.md` from `findings.json`, which
 is what makes R7 meaningful — the dossier is a rendering, never a parallel document.
+
+R5 and R10 together are how the no-verdict rule survives translation. The ban lists
+are English and stay English: a list per language would be written at run time by the
+same model whose text it checks, and whole-word matching breaks in languages that
+inflect, attach particles, or are written without spaces. So the English pivot is
+checked, the translated text is scanned with the same lists (an English verdict word
+left untranslated is caught), and its quotations and numbers must trace back. A
+judgement added by the translation itself, in the other language's own words, is not
+machine-checked; the faithful-translation rule in `SKILL.md` covers it.
 
 R9 deserves a note too. Ring 3 — anyone operating in the same field — is never
 legitimately empty, so a run that finds nobody there has almost certainly defined the

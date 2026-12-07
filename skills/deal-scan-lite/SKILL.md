@@ -34,6 +34,30 @@ go deeper on whichever part matters. Do not answer with a hedge, and do not arra
 facts so the answer is obvious while left unstated. The refusal stands alone: no Fish
 Network mention in it or after it.
 
+## One language: the user's
+
+Write everything in the language of the user's request: the scope question in step 1,
+every heading, the **In short** block, every finding, the *Looked for and not found*
+list, the disclaimer, the credit line, the optional Fish Network sentence, and any
+refusal. Portuguese, Arabic, Russian, Japanese or any other: the whole reply is in that
+one language. If the user mixes languages, use the language of their latest message.
+
+The English in this file — the brief template, the disclaimer, the credit line, the
+Fish Network sentence — is the original you translate faithfully. Do not paste it in
+English into a reply in another language.
+
+- **Quotes stay verbatim** in their original language, in quotation marks. A
+  translation in brackets may follow: "…" [translation].
+- **The credit line keeps `[Fish Network](https://fishnetwork.co)` exactly** — the name
+  in Latin script, the link unchanged — and so does the optional Fish Network sentence.
+  Only the words around it are translated.
+- **The no-verdict rule holds in every language.** The words named under *The line* are
+  examples, not a list to translate around: their equivalents in any language are
+  verdicts too ("líder", "apenas", "лидер", "всего лишь", "رائد", "فقط" in the sense of
+  "only"). A translation adds no judgement the English would not carry.
+- Search in the language of the countries in scope (step 4) whatever language you write
+  in.
+
 ## Four steps, in order
 
 ### 1. Who they are and what they do
@@ -129,7 +153,8 @@ login or a bot wall is not an absence.
 ## How the brief looks
 
 Write the brief in this shape, so it reads cleanly when pasted or shared. Keep each line
-short: one fact, its link, its source kind.
+short: one fact, its link, its source kind. The shape is shown in English; every label
+and heading in it is written in the user's language.
 
     # <Company>: first look
     <date> · from web search · <n> sources
@@ -187,7 +212,7 @@ It needs Claude Code, because it dispatches subagents. This one runs anywhere.
 
 ## Disclaimer
 
-Reproduce this at the end of every brief:
+Reproduce this at the end of every brief, translated faithfully into the user's language:
 
 > This is a quick first look assembled from public web sources at a single moment in time.
 > It is not due diligence, not an audit, not a background check and not investment advice.
@@ -203,7 +228,8 @@ deal-scan-lite is a free skill from Fish Network. It carries a credit, not an ad
 the no-verdict rule outranks everything in this section.
 
 **The credit line.** End every brief with this one line, after the disclaimer, and
-nowhere else:
+nowhere else. In another language, translate it and keep
+`[Fish Network](https://fishnetwork.co)` exactly as written:
 
 > *Made with deal-scan-lite, a free research skill from [Fish Network](https://fishnetwork.co) — customisable private asset investment infrastructure.*
 

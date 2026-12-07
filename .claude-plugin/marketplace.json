@@ -4,14 +4,14 @@
     "name": "Alex Nykonovych"
   },
   "metadata": {
-    "description": "deal-scan-lite is a quick web-search brief on one company — team, what it does, field size, whether it has raised, and who else works in the field — with a link on every line and no setup. deal-scan is the full version: four researchers in parallel, every quote verified against the live page by script, gated by ten rules.",
-    "version": "1.1.0"
+    "description": "Free due-diligence research on one startup, from public sources, with a source link on every line and no verdicts. deal-scan-lite: a quick web-search brief that runs anywhere. deal-scan: the full version for Claude Code — four researchers in parallel, every quote checked against the live page by script, gated by eleven rules. Made by Fish Network.",
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "deal-scan",
       "source": "./",
-      "description": "deal-scan-lite is a quick web-search brief on one company — team, what it does, field size, whether it has raised, and who else works in the field — with a link on every line and no setup. deal-scan is the full version: four researchers in parallel, every quote verified against the live page by script, gated by ten rules."
+      "description": "Free due-diligence research on one startup, from public sources, with a source link on every line and no verdicts. deal-scan-lite: a quick web-search brief that runs anywhere. deal-scan: the full version for Claude Code — four researchers in parallel, every quote checked against the live page by script, gated by eleven rules. Made by Fish Network."
     }
   ]
 }

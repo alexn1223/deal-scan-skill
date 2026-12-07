@@ -3,18 +3,9 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 dist/
+*.zip
 .venv/
 venv/
 
-# run outputs
-inputs.yaml
-assumptions.yaml
-terms.json
-cite-report.json
-output.md
-model.xlsx
-summary.md
-thesis-draft.json
-thesis.json
-thesis.md
-thesis.manifest.json
+# local test runs (real outputs; the showcase run is copied into skills/deal-scan/samples/)
+test-runs/

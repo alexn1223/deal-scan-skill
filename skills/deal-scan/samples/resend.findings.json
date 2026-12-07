@@ -1,0 +1,4809 @@
+{
+  "run": {
+    "target": "Resend",
+    "branch": "equity",
+    "tier": 0,
+    "gear": "scan",
+    "started_at": "2026-12-07T10:47:54Z",
+    "fetch_count": 171,
+    "verified_at": "2026-12-07T11:14:09Z"
+  },
+  "claims": [
+    {
+      "id": "sc1",
+      "block": "scope",
+      "researcher": "orchestrator",
+      "statement": "Working definition of the field, from the company's own site: an email sending platform and API for developers, covering transactional and marketing email.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:47:54Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:31Z"
+        },
+        {
+          "url": "https://resend.com/about",
+          "quote": "Building the modern email sending platform",
+          "fetched_at": "2026-12-07T10:47:54Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:32Z"
+        }
+      ]
+    },
+    {
+      "id": "sc2",
+      "block": "scope",
+      "researcher": "orchestrator",
+      "statement": "Working definition of the countries: the United States first, from USD pricing and a San Francisco address, plus Europe, from remote hiring there. No customer-country breakdown is published.",
+      "sources": [
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "Domains - $20 / mo",
+          "fetched_at": "2026-12-07T10:47:54Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:32Z"
+        },
+        {
+          "url": "https://resend.com/about",
+          "quote": "San Francisco, CA 94114",
+          "fetched_at": "2026-12-07T10:47:54Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:33Z"
+        },
+        {
+          "url": "https://resend.com/careers",
+          "quote": "Europe",
+          "fetched_at": "2026-12-07T10:47:54Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9662,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:34Z"
+        }
+      ]
+    },
+    {
+      "id": "co1",
+      "block": "existence",
+      "statement": "Resend's terms of service name Plus Five Five, Inc. as the contracting company.",
+      "sources": [
+        {
+          "url": "https://resend.com/legal/terms-of-service",
+          "quote": "between Plus Five Five, Inc.",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 24108,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:34Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co2",
+      "block": "existence",
+      "statement": "Resend's privacy policy states the resend.com website is operated by Plus Five Five, Inc.",
+      "sources": [
+        {
+          "url": "https://resend.com/legal/privacy-policy",
+          "quote": "website operated by Plus Five Five, Inc.",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 18094,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:35Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co3",
+      "block": "existence",
+      "statement": "Resend's data processing addendum names Plus Five Five, Inc. as data importer at 2261 Market Street #5039, San Francisco, CA 94114.",
+      "sources": [
+        {
+          "url": "https://resend.com/legal/dpa",
+          "quote": "Name: Plus Five Five, Inc. Address: 2261 Market Street #5039 San Francisco, CA 94114",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 45234,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:36Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co4",
+      "block": "existence",
+      "statement": "The USPTO record for the RESEND mark lists the owner as Plus Five Five Inc, a corporation organized in Delaware, at 2261 Market Street #5039, San Francisco.",
+      "sources": [
+        {
+          "url": "https://tsdr.uspto.gov/statusview/sn98034795",
+          "quote": "Owner Name: PLUS FIVE FIVE INC Owner Address: 2261 Market Street #5039 San Francisco, CALIFORNIA UNITED STATES 94114 Legal Entity Type: CORPORATION State or Country Where Organized: DELAWARE",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "registry",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3587,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:38Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co5",
+      "block": "existence",
+      "statement": "Resend's terms of service select California law as governing law.",
+      "sources": [
+        {
+          "url": "https://resend.com/legal/terms-of-service",
+          "quote": "governed and construed in accordance with the laws of the State of California",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 24108,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:39Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co6",
+      "block": "existence",
+      "statement": "Resend's handbook states the company was incorporated in January 2023.",
+      "sources": [
+        {
+          "url": "https://resend.com/handbook/company/how-we-got-here",
+          "quote": "Resend was incorporated in January 2023",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16614,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:41Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co7",
+      "block": "existence",
+      "statement": "Founding year differs by source: YC and Sacra give 2023, Tracxn gives 2022, and Resend's about page dates its open source start to 2022.",
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Resend Founded: 2023 Batch: Winter 2023",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14107,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:45Z"
+        },
+        {
+          "url": "https://sacra.com/c/resend/",
+          "quote": "FOUNDING YEAR 2023",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 17800,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:48Z"
+        },
+        {
+          "url": "https://tracxn.com/d/companies/resend/__YbYT3aYP6TVx8yBNOc10TTaG6NGPu4hRB9R82WzUZF4",
+          "quote": "Founded Year 2022 Location San Francisco, United States",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10964,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:50Z"
+        },
+        {
+          "url": "https://resend.com/about",
+          "quote": "Resend started with an open source project in 2022.",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:51Z"
+        }
+      ],
+      "researcher": "company",
+      "conflict": true
+    },
+    {
+      "id": "co8",
+      "block": "existence",
+      "statement": "Y Combinator's company directory lists Resend in the Winter 2023 batch with status Active and Diana Hu as primary partner.",
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Batch: Winter 2023 Team Size: 45 Status: Active Primary Partner: Diana Hu",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14077,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:52Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co9",
+      "block": "existence",
+      "statement": "Resend's site footer gives a San Francisco address of 2261 Market Street #5039.",
+      "sources": [
+        {
+          "url": "https://resend.com/about",
+          "quote": "2261 Market Street #5039 San Francisco, CA 94114",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:06:52Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co10",
+      "block": "footprint",
+      "statement": "The .com registry RDAP record for resend.com gives a domain registration date of 23 Aug 2002.",
+      "sources": [
+        {
+          "url": "https://rdap.verisign.com/com/v1/domain/resend.com",
+          "quote": "\"eventAction\":\"registration\",\"eventDate\":\"2002-08-23T22:49:36Z\"",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "registry",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2731,
+            "body": "data"
+          },
+          "verified_at": "2026-12-07T11:06:53Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co11",
+      "block": "footprint",
+      "statement": "The RDAP record for resend.com lists Amazon Route 53 (awsdns) name servers.",
+      "sources": [
+        {
+          "url": "https://rdap.verisign.com/com/v1/domain/resend.com",
+          "quote": "\"ldhName\":\"NS-1017.AWSDNS-63.NET\"",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "registry",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2731,
+            "body": "data"
+          },
+          "verified_at": "2026-12-07T11:06:54Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co12",
+      "block": "footprint",
+      "statement": "resend.com MX records point to Google mail servers.",
+      "sources": [
+        {
+          "url": "https://dns.google/resolve?name=resend.com&type=MX",
+          "quote": "\"data\":\"1 aspmx.l.google.com.\"",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "registry",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 514,
+            "body": "data"
+          },
+          "verified_at": "2026-12-07T11:06:56Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co13",
+      "block": "footprint",
+      "statement": "The earliest Wayback Machine capture of resend.com is dated 25 Jan 1999.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/cdx/search/cdx?url=resend.com&limit=3&output=json",
+          "quote": "\"19990125102728\",\"http://www.resend.com:80/\"",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "archive",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 443,
+            "body": "data"
+          },
+          "verified_at": "2026-12-07T11:07:01Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co14",
+      "block": "footprint",
+      "statement": "The first Wayback Machine capture of resend.com from 2022 onward is dated 27 Dec 2022.",
+      "sources": [
+        {
+          "url": "http://web.archive.org/cdx/search/cdx?url=resend.com&from=2022&limit=2&output=json",
+          "quote": "\"20221227223733\",\"https://resend.com/\"",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "archive",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 310,
+            "body": "data"
+          },
+          "verified_at": "2026-12-07T11:07:04Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co15",
+      "block": "footprint",
+      "statement": "resend.com robots.txt allows all crawlers and declares content signals for AI training, search and AI input.",
+      "sources": [
+        {
+          "url": "https://resend.com/robots.txt",
+          "quote": "Content-Signal: ai-train=yes, search=yes, ai-input=yes",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 142,
+            "body": "data"
+          },
+          "verified_at": "2026-12-07T11:07:04Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co16",
+      "block": "footprint",
+      "statement": "Resend's blog lists the Introducing Resend post on 4 Jan 2023.",
+      "sources": [
+        {
+          "url": "https://resend.com/about",
+          "quote": "Introducing Resend Jan 4, 2023",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:05Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co17",
+      "block": "footprint",
+      "statement": "Resend's about page describes a fully remote team and a 2026 team offsite in Rio de Janeiro.",
+      "sources": [
+        {
+          "url": "https://resend.com/about",
+          "quote": "A fully remote team on a mission",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:06Z"
+        },
+        {
+          "url": "https://resend.com/about",
+          "quote": "Resend Team at Rio de Janeiro Offsite 2026",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:07Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co18",
+      "block": "footprint",
+      "statement": "Headcount differs by source: the YC directory gives a team size of 45; Tracxn gives 80 employees as of 31 Oct 2026.",
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Team Size: 45",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14087,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:08Z"
+        },
+        {
+          "url": "https://tracxn.com/d/companies/resend/__YbYT3aYP6TVx8yBNOc10TTaG6NGPu4hRB9R82WzUZF4",
+          "quote": "Employee Count 80 as on Oct 31, 2026",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10964,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:08Z"
+        }
+      ],
+      "researcher": "company",
+      "conflict": true
+    },
+    {
+      "id": "co19",
+      "block": "funding",
+      "statement": "Resend and TechCrunch reported a $3M seed round on 18 Jul 2023.",
+      "sources": [
+        {
+          "url": "https://resend.com/blog/resend-raises-3m-seed-round",
+          "quote": "Resend just raised a $3M seed round",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3933,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:09Z"
+        },
+        {
+          "url": "https://techcrunch.com/2023/07/18/developer-focused-email-platform-resend-raises-3m/",
+          "quote": "today announced a $3 million seed funding round",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7754,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:12Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co20",
+      "block": "funding",
+      "statement": "The seed round date differs by source: Resend's handbook and Sacra date it April 2023; the Resend blog post and TechCrunch article are dated July 2023.",
+      "sources": [
+        {
+          "url": "https://resend.com/handbook/company/how-we-got-here",
+          "quote": "Apr 2023: $3m seed round",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16614,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:13Z"
+        },
+        {
+          "url": "https://sacra.com/c/resend/",
+          "quote": "raised a $3 million seed round in April 2023, announced in July",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 17800,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:14Z"
+        },
+        {
+          "url": "https://resend.com/blog/resend-raises-3m-seed-round",
+          "quote": "July 18th, 2023 Resend raises $3M",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3933,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:16Z"
+        }
+      ],
+      "researcher": "company",
+      "conflict": true
+    },
+    {
+      "id": "co21",
+      "block": "funding",
+      "statement": "Resend's seed post and TechCrunch name Y Combinator and SV Angel as seed participants, alongside angel investors including Elad Gil and Lachy Groom.",
+      "sources": [
+        {
+          "url": "https://resend.com/blog/resend-raises-3m-seed-round",
+          "quote": "We're also thrilled to have participation from SV Angel",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3933,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:16Z"
+        },
+        {
+          "url": "https://techcrunch.com/2023/07/18/developer-focused-email-platform-resend-raises-3m/",
+          "quote": "While Y Combinator and SV Angel participated in this round",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7754,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:17Z"
+        },
+        {
+          "url": "https://techcrunch.com/2023/07/18/developer-focused-email-platform-resend-raises-3m/",
+          "quote": "angel investors, including Elad Gil, Lachy Groom",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7754,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:17Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co22",
+      "block": "funding",
+      "statement": "Resend announced Y Combinator backing on 1 Feb 2023.",
+      "sources": [
+        {
+          "url": "https://resend.com/blog/y-combinator",
+          "quote": "We're excited to announce that Resend is now backed by Y Combinator.",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2035,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:19Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co23",
+      "block": "funding",
+      "statement": "Resend announced an $18M Series A led by Andreessen Horowitz; a16z's own post dated 4 Dec 2024 states it led the Series A and joined the board.",
+      "sources": [
+        {
+          "url": "https://resend.com/blog/series-a",
+          "quote": "Resend just raised an $18M Series A led by Andreessen Horowitz.",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 4341,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:20Z"
+        },
+        {
+          "url": "https://a16z.com/announcement/investing-in-resend/",
+          "quote": "We are excited to lead their series A and join the board of Resend.",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14919,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:23Z"
+        },
+        {
+          "url": "https://a16z.com/announcement/investing-in-resend/",
+          "quote": "Posted December 4, 2024",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14919,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:23Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co24",
+      "block": "funding",
+      "statement": "Resend's Series A post names Y Combinator and Basecase as existing investors expanding their investments; CB Insights lists Series A investors including Andreessen Horowitz, Ali Rowghani, Eric Muntz, Guillermo Rauch and Michael Grinich.",
+      "sources": [
+        {
+          "url": "https://resend.com/blog/series-a",
+          "quote": "Existing investors like Y Combinator and Basecase are expanding their initial investments.",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 4341,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:24Z"
+        },
+        {
+          "url": "https://www.cbinsights.com/company/resend/financials",
+          "quote": "Series A $18M Andreessen Horowitz , Ali Rowghani , Eric Muntz , Guillermo Rauch , Michael Grinich",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6106,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:28Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co25",
+      "block": "funding",
+      "statement": "Resend appears in the list of investments on a16z's own investments page.",
+      "sources": [
+        {
+          "url": "https://a16z.com/investments/",
+          "quote": "Replit Rescale Resend Resourcely",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 17286,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:29Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co26",
+      "block": "funding",
+      "statement": "Total funding differs by source: Tracxn gives $21M in 2 rounds; CB Insights gives $21.5M over 5 rounds; Sacra gives $21M across the announced seed and Series A plus YC's investment.",
+      "sources": [
+        {
+          "url": "https://tracxn.com/d/companies/resend/__YbYT3aYP6TVx8yBNOc10TTaG6NGPu4hRB9R82WzUZF4",
+          "quote": "Total Funding $21M in 2 rounds",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10964,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:30Z"
+        },
+        {
+          "url": "https://www.cbinsights.com/company/resend/financials",
+          "quote": "Resend has raised $21.5M over 5 rounds",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6106,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:30Z"
+        },
+        {
+          "url": "https://sacra.com/c/resend/",
+          "quote": "Its announced seed and Series A rounds total $21 million",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 17800,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:32Z"
+        }
+      ],
+      "researcher": "company",
+      "conflict": true
+    },
+    {
+      "id": "co27",
+      "block": "funding",
+      "statement": "CB Insights lists a valuation of $25M in April 2023; Sacra states the Series A valuation was not disclosed.",
+      "sources": [
+        {
+          "url": "https://www.cbinsights.com/company/resend/financials",
+          "quote": "valuation in April 2023 was $25M",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6106,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:32Z"
+        },
+        {
+          "url": "https://sacra.com/c/resend/",
+          "quote": "The Series A valuation was not disclosed.",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 17800,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:33Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "co28",
+      "block": "funding",
+      "statement": "Resend's about page lists investors including Jennifer Li (GP at a16z), Yoko Li (Partner at a16z), Diana Hu (Partner at Y Combinator) and Christopher Golda (Rogue Capital); Tracxn lists SV Angel and Rogue Capital among investors.",
+      "sources": [
+        {
+          "url": "https://resend.com/about",
+          "quote": "Jennifer Li GP at a16z",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:34Z"
+        },
+        {
+          "url": "https://resend.com/about",
+          "quote": "Christopher Golda Founder of Rogue Capital",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:35Z"
+        },
+        {
+          "url": "https://resend.com/about",
+          "quote": "Yoko Li Partner at a16z",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:36Z"
+        },
+        {
+          "url": "https://tracxn.com/d/companies/resend/__YbYT3aYP6TVx8yBNOc10TTaG6NGPu4hRB9R82WzUZF4",
+          "quote": "SV Angel , Rogue Capital & 14 others",
+          "fetched_at": "2026-12-07T10:56:31Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10964,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:37Z"
+        }
+      ],
+      "researcher": "company"
+    },
+    {
+      "id": "pe1",
+      "block": "people",
+      "statement": "resend.com/about describes three founders and names them as Zeno Rocha, Bu Kinoshita and Jonni Lundy. The Y Combinator company profile names two founders, Bu Kinoshita and Zeno Rocha, and lists two people under Active Founders.",
+      "sources": [
+        {
+          "url": "https://resend.com/about",
+          "quote": "Three builders who care about craft, attention to detail, and quality.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:37Z"
+        },
+        {
+          "url": "https://resend.com/about",
+          "quote": "From left to right: Zeno Rocha , Bu Kinoshita , and Jonni Lundy",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:38Z"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Founded in 2023 by Bu Kinoshita and Zeno Rocha",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14137,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:39Z"
+        }
+      ],
+      "conflict": true,
+      "researcher": "people"
+    },
+    {
+      "id": "pe2",
+      "block": "people",
+      "statement": "Zeno Rocha is given the title Founder & CEO of Resend on the Resend humans page, his own site, his GitHub profile, and as Founder/CEO on the Y Combinator profile.",
+      "sources": [
+        {
+          "url": "https://resend.com/humans/zeno-rocha",
+          "quote": "Zeno Rocha Founder & CEO",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 8748,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:41Z"
+        },
+        {
+          "url": "https://zenorocha.com",
+          "quote": "Founder & CEO at Resend",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 524,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:46Z"
+        },
+        {
+          "url": "https://github.com/zenorocha",
+          "quote": "Founder & CEO @ Resend",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6041,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:49Z"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Zeno Rocha Founder/CEO",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14077,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:50Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe3",
+      "block": "people",
+      "statement": "Bu Kinoshita is given the title Co-Founder & CTO on the Resend humans page, co-founder and CTO on his GitHub profile, and is listed with the label Founder and a self-description as Co-founder & CTO on the Y Combinator profile. His personal site bukinoshita.com carries no title.",
+      "sources": [
+        {
+          "url": "https://resend.com/humans/bu-kinoshita",
+          "quote": "Bu Kinoshita Co-Founder & CTO",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7008,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:52Z"
+        },
+        {
+          "url": "https://github.com/bukinoshita",
+          "quote": "cto & co-founder @resend and building react.email",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6119,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:53Z"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Co-founder & CTO at Resend and building react.email.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14097,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:54Z"
+        },
+        {
+          "url": "https://bukinoshita.com",
+          "quote": "crafting the future of communications",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 726,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:56Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe4",
+      "block": "people",
+      "statement": "Jonni Lundy is given the title Co-Founder & COO on the Resend humans page, his own site and his GitHub profile. The Resend handbook history says he joined the founding team as Operations Manager in January 2023. The Y Combinator profile does not list him among its founders (see pe1).",
+      "sources": [
+        {
+          "url": "https://resend.com/humans/jonni-lundy",
+          "quote": "Jonni Lundy Co-Founder & COO",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6347,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:57Z"
+        },
+        {
+          "url": "https://jonnilundy.com",
+          "quote": "Cofounder & COO at Resend.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 490,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:07:59Z"
+        },
+        {
+          "url": "https://github.com/jonnilundy",
+          "quote": "Cofounder and COO at @resend",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5869,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:00Z"
+        },
+        {
+          "url": "https://resend.com/handbook/company/how-we-got-here",
+          "quote": "This was also the month Jonni Lundy joined our founding team as Operations Manager.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16614,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:02Z"
+        }
+      ],
+      "conflict": true,
+      "researcher": "people"
+    },
+    {
+      "id": "pe5",
+      "block": "people",
+      "statement": "Start dates for Resend differ by source: resend.com/about says Resend started with an open source project in 2022; the handbook history dates the side project to Aug 2022 and incorporation to January 2023; the Y Combinator profile gives Founded 2023 and batch Winter 2023.",
+      "sources": [
+        {
+          "url": "https://resend.com/about",
+          "quote": "Resend started with an open source project in 2022.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:03Z"
+        },
+        {
+          "url": "https://resend.com/handbook/company/how-we-got-here",
+          "quote": "Aug 2022: Reimagining email",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16614,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:04Z"
+        },
+        {
+          "url": "https://resend.com/handbook/company/how-we-got-here",
+          "quote": "Resend was incorporated in January 2023",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16614,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:05Z"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Founded: 2023 Batch: Winter 2023",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14107,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:06Z"
+        }
+      ],
+      "conflict": true,
+      "researcher": "people"
+    },
+    {
+      "id": "pe6",
+      "block": "people",
+      "statement": "The Y Combinator profile names Diana Hu as Resend's primary partner. The Resend handbook says the founders pitched Gustaf, Harj and Diana, quit their jobs and moved to San Francisco for the Winter 2023 batch.",
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Primary Partner: Diana Hu",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14047,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:07Z"
+        },
+        {
+          "url": "https://resend.com/handbook/company/how-we-got-here",
+          "quote": "After pitching the idea to Gustaf, Harj, and Diana, they finally accepted our application!",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16614,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:08Z"
+        },
+        {
+          "url": "https://resend.com/handbook/company/how-we-got-here",
+          "quote": "We immediately quit our jobs and moved to San Francisco to join the YC Winter 2023 batch.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16614,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:08Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe7",
+      "block": "people",
+      "statement": "Zeno Rocha lists himself as VP of Developer Experience at WorkOS from Jul 2021 to Dec 2022 and announced the role in a July 2021 post. WorkOS's own blog carries a post dated November 23, 2022 under his name; that WorkOS page does not state his title. SaaStr's page for the related talk names him as WorkOS VP of Developer Experience.",
+      "sources": [
+        {
+          "url": "https://zenorocha.com/about",
+          "quote": "VP of Developer Experience WorkOS • Los Angeles, California Jul 2021 – Dec 2022",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2997,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:10Z"
+        },
+        {
+          "url": "https://zenorocha.com/why-im-joining-workos",
+          "quote": "I accepted a position as VP of Developer Experience at WorkOS.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7831,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:10Z"
+        },
+        {
+          "url": "https://workos.com/blog/the-founders-guide-to-developer-led-growth",
+          "quote": "Zeno Rocha November 23, 2022",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10559,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:13Z"
+        },
+        {
+          "url": "https://www.saastr.com/the-founders-guide-to-developer-led-growth-with-workos-video",
+          "quote": "VP of Developer Experience Zeno Rocha",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14938,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:17Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe8",
+      "block": "people",
+      "statement": "Zeno Rocha lists himself as Chief Product Officer of Liferay Cloud from Jun 2018 to Jul 2021. A Liferay Vision Latam 2021 speaker page on liferay.com names him Chief Product Officer for Liferay Cloud.",
+      "sources": [
+        {
+          "url": "https://zenorocha.com/about",
+          "quote": "Chief Product Officer Liferay Cloud, Inc • Los Angeles, California Jun 2018 – Jul 2021",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2997,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:18Z"
+        },
+        {
+          "url": "https://www.liferay.com/web/events/vision-latam/speakers",
+          "quote": "Zeno Rocha is the Chief Product Officer for Liferay Cloud.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9235,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:21Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe9",
+      "block": "people",
+      "statement": "Zeno Rocha lists his 2015 to 2018 Liferay title as Principal Developer Advocate. A Liferay press release on liferay.com gives his title as Principal Developer Relations Advocate. A June 15, 2017 liferay.dev post under his name introduces the Liferay Developer Relations team.",
+      "sources": [
+        {
+          "url": "https://zenorocha.com/about",
+          "quote": "Principal Developer Advocate Liferay, Inc • Los Angeles, California Mar 2015 – Jun 2018",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2997,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:21Z"
+        },
+        {
+          "url": "https://www.liferay.com/w/liferay-announces-developer-relations-team",
+          "quote": "Zeno Rocha, Principal Developer Relations Advocate, Liferay",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 13494,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:22Z"
+        },
+        {
+          "url": "https://liferay.dev/blogs/-/blogs/introducing-the-liferay-developer-relations-team",
+          "quote": "Introducing the Liferay Developer Relations team Zeno Rocha June 15, 2017",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6413,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:25Z"
+        }
+      ],
+      "conflict": true,
+      "researcher": "people"
+    },
+    {
+      "id": "pe10",
+      "block": "people",
+      "statement": "Zeno Rocha lists himself as Front-end Engineer at Liferay Latin America from Jul 2012. A liferay.dev post under his name dated July 09, 2014 is titled What I learned in 2 years at Liferay.",
+      "sources": [
+        {
+          "url": "https://zenorocha.com/about",
+          "quote": "Front-end Engineer Liferay Latin America • Recife, Brazil Jul 2012 – Mar 2015",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2997,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:26Z"
+        },
+        {
+          "url": "https://liferay.dev/b/what-i-learned-in-2-years-at-liferay",
+          "quote": "What I learned in 2 years at Liferay Zeno Rocha July 09, 2014",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6988,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:27Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe11",
+      "block": "people",
+      "statement": "Zeno Rocha lists earlier roles at Globo (Oct 2011 to Jul 2012), Petrobras (Feb 2011 to Oct 2011) and Caos! Design (Sep 2009 to Feb 2011). The Liferay speaker bio on liferay.com repeats Globo and Petrobras.",
+      "sources": [
+        {
+          "url": "https://zenorocha.com/about",
+          "quote": "Front-end Engineer Globo • Rio de Janeiro, Brazil Oct 2011 – Jul 2012",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2997,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:28Z"
+        },
+        {
+          "url": "https://zenorocha.com/about",
+          "quote": "Software Engineer Petrobras • Rio de Janeiro, Brazil Feb 2011 – Oct 2011",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2997,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:28Z"
+        },
+        {
+          "url": "https://zenorocha.com/about",
+          "quote": "Web Developer Caos! Design • Rio de Janeiro, Brazil Sep 2009 – Feb 2011",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2997,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:29Z"
+        },
+        {
+          "url": "https://www.liferay.com/web/events/vision-latam/speakers",
+          "quote": "worked at major companies in Latin America, such as Globo and Petrobras",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9235,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:29Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe12",
+      "block": "people",
+      "statement": "On the Y Combinator profile Bu Kinoshita describes himself as the first engineering hire at WorkOS and describes WorkOS as a Series B company valued at $500M. WorkOS's own Series B announcement states an $80m Series B led by Greenoaks and gives no valuation in its text.",
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "1st eng hire at WorkOS, which is now a Series B company valued at $500M.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14027,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:30Z"
+        },
+        {
+          "url": "https://workos.com/blog/series-b",
+          "quote": "WorkOS has raised $80m in Series B financing, led by Greenoaks",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9686,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:31Z"
+        }
+      ],
+      "conflict": true,
+      "researcher": "people"
+    },
+    {
+      "id": "pe13",
+      "block": "people",
+      "statement": "A June 2017 liferay.dev post introducing Liferay's Developer Relations team lists Jonathan Lundy (Jonni) as a team member who had joined Liferay the previous year on the WeDeploy team. Jonni Lundy writes that he joined Resend when Zeno asked him.",
+      "sources": [
+        {
+          "url": "https://liferay.dev/blogs/-/blogs/introducing-the-liferay-developer-relations-team",
+          "quote": "Jonni decided to give his career path a 180 when he joined Liferay last year and started working on the WeDeploy team.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6413,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:32Z"
+        },
+        {
+          "url": "https://jonnilundy.com/thoughts/why-i-do-it",
+          "quote": "When Zeno asked to join Resend, my first thought was",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6939,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:33Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe14",
+      "block": "people",
+      "statement": "Zeno Rocha's site describes ByteTalk as a podcast he hosted with Jonni, with episodes listed in August 2021.",
+      "sources": [
+        {
+          "url": "https://zenorocha.com/podcasts",
+          "quote": "ByteTalk A podcast where Jonni and I interview the most productive people in tech.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 4631,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:34Z"
+        },
+        {
+          "url": "https://zenorocha.com/podcasts",
+          "quote": "Mechanical Keyboards, Streaming, and Pizza with Cassidy Williams Aug 5, 2021",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 4631,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:34Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe15",
+      "block": "people",
+      "statement": "Counts of Zeno Rocha's talks differ across sources: his about page says over 110 conferences, his talks page says more than 130 talks, and a 2017 liferay.dev bio says over a hundred talks in the previous five years.",
+      "sources": [
+        {
+          "url": "https://zenorocha.com/about",
+          "quote": "speak in over 110 conferences worldwide",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2997,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:35Z"
+        },
+        {
+          "url": "https://zenorocha.com/talks",
+          "quote": "gave more than 130 talks",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16470,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:36Z"
+        },
+        {
+          "url": "https://liferay.dev/blogs/-/blogs/introducing-the-liferay-developer-relations-team",
+          "quote": "giving over a hundred talks in the last five years",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6413,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:37Z"
+        }
+      ],
+      "conflict": true,
+      "researcher": "people"
+    },
+    {
+      "id": "pe16",
+      "block": "people",
+      "statement": "Zeno Rocha's talks page lists a 2024 Epic Web Conf talk and a 2022 SaaStr Annual talk. The Epic Web Conf 2024 schedule lists the talk under his name, and SaaStr's site hosts the WorkOS talk video.",
+      "sources": [
+        {
+          "url": "https://zenorocha.com/talks",
+          "quote": "Presentation: The Next Generation of Developer-First Products",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16470,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:38Z"
+        },
+        {
+          "url": "https://www.epicweb.dev/conf/2024",
+          "quote": "The Next Generation of Developer-First Products Watch Zeno Rocha",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 4663,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:40Z"
+        },
+        {
+          "url": "https://zenorocha.com/talks",
+          "quote": "Presentation: The Founder's Guide to Developer-led Growth",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16470,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:41Z"
+        },
+        {
+          "url": "https://www.saastr.com/the-founders-guide-to-developer-led-growth-with-workos-video",
+          "quote": "The Founder's Guide to Developer-led Growth",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14938,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:42Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe17",
+      "block": "people",
+      "statement": "Zeno Rocha's podcasts page lists guest appearances from 2016 to 2026, including The Changelog in 2024, and a show of his own called Builder Stories with episodes dated 2026.",
+      "sources": [
+        {
+          "url": "https://zenorocha.com/podcasts",
+          "quote": "Getting to Resend on The Changelog Apr 4, 2024",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 4631,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:42Z"
+        },
+        {
+          "url": "https://zenorocha.com/podcasts",
+          "quote": "Builder Stories My new show where I chat with the people behind the best products in tech.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 4631,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:43Z"
+        },
+        {
+          "url": "https://zenorocha.com/podcasts",
+          "quote": "Zeno Rocha no Dev Na Estrada Jul 22, 2016",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 4631,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:44Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe18",
+      "block": "people",
+      "statement": "Dracula theme: Zeno Rocha's projects page lists Dracula with 11M+ users. draculatheme.com credits Zeno and Luxonauta and dates its origin story October 12th, 2013. The GitHub repository dracula/dracula-theme is online.",
+      "sources": [
+        {
+          "url": "https://zenorocha.com/projects",
+          "quote": "Dracula One dark theme for all platforms 11M+ users",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2559,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:44Z"
+        },
+        {
+          "url": "https://draculatheme.com/about",
+          "quote": "by Zeno and Luxonauta",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 4317,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:50Z"
+        },
+        {
+          "url": "https://draculatheme.com/about",
+          "quote": "October 12th, 2013",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 4317,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:51Z"
+        },
+        {
+          "url": "https://github.com/dracula/dracula-theme",
+          "quote": "One theme. All platforms.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9642,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:53Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe19",
+      "block": "people",
+      "statement": "clipboard.js: Zeno Rocha's projects page lists it with 34k+ stars. The GitHub repository zenorocha/clipboard.js is online.",
+      "sources": [
+        {
+          "url": "https://zenorocha.com/projects",
+          "quote": "Clipboard.js Library to copy text to clipboard 34k+ stars",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2559,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:54Z"
+        },
+        {
+          "url": "https://github.com/zenorocha/clipboard.js",
+          "quote": "Modern copy to clipboard. No Flash. Just 3kb gzipped",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 11847,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:55Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe20",
+      "block": "people",
+      "statement": "React Email: the Resend handbook dates the react.email open-source launch to Dec 2022 and Zeno Rocha's projects page lists it with 3M+ downloads. The GitHub repository resend/react-email is online.",
+      "sources": [
+        {
+          "url": "https://resend.com/handbook/company/how-we-got-here",
+          "quote": "Dec 2022: Open source launch We launched react.email",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16614,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:56Z"
+        },
+        {
+          "url": "https://zenorocha.com/projects",
+          "quote": "React Email Next generation of writing emails 3M+ downloads",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2559,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:57Z"
+        },
+        {
+          "url": "https://github.com/resend/react-email",
+          "quote": "Build and send emails using React",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 8690,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:58Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe21",
+      "block": "people",
+      "statement": "Bu Kinoshita's Y Combinator bio says he built two open-source products, Taskr and Secret, featured at #1 and #4 on Product Hunt. GitHub repositories bukinoshita/taskr and bukinoshita/secret are online.",
+      "sources": [
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "2 products that were OSS, Taskr and Secret, which were featured in the #1 and #4 on Product Hunt",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14047,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:08:59Z"
+        },
+        {
+          "url": "https://github.com/bukinoshita/taskr",
+          "quote": "A simple task manager app",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6155,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:00Z"
+        },
+        {
+          "url": "https://github.com/bukinoshita/secret",
+          "quote": "send a message through a safe, private, and encrypted link",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7857,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:02Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pe22",
+      "block": "people",
+      "statement": "Current headcount differs by source: the resend.com humans page says a team of 57; Jonni Lundy's post dated November 20, 2026 says 56 people, 4 managers, 8 squads and 5 squad leads; the Y Combinator profile gives Team Size 45 and 45 employees.",
+      "sources": [
+        {
+          "url": "https://resend.com/humans",
+          "quote": "We're a team of 57 makers who believes in building great software that inspires others.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2859,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:03Z"
+        },
+        {
+          "url": "https://jonnilundy.com/thoughts/the-cultural-challenges-of-50-people",
+          "quote": "Now we have 56 people , 4 managers, 8 squads, and 5 squad leads.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 12478,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:05Z"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Team Size: 45",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14197,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:06Z"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Resend has 45 employees",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14097,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:08Z"
+        }
+      ],
+      "conflict": true,
+      "researcher": "people"
+    },
+    {
+      "id": "pe23",
+      "block": "people",
+      "statement": "Earlier headcounts stated by Resend people: the handbook gives a team of 10 at the Nov 2024 offsite and 28 at the Dec 2025 offsite; Jonni Lundy's November 2026 post says Resend had 26 people last October, split as 3 founders, 2 marketers, 2 operators, 3 success, 3 designers and 13 engineers.",
+      "sources": [
+        {
+          "url": "https://resend.com/handbook/company/how-we-got-here",
+          "quote": "Our team of 10 people flew to Floripa, Brazil",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16614,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:09Z"
+        },
+        {
+          "url": "https://resend.com/handbook/company/how-we-got-here",
+          "quote": "Our team of 28 people flew to Tuscany, Italy",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16614,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:10Z"
+        },
+        {
+          "url": "https://jonnilundy.com/thoughts/the-cultural-challenges-of-50-people",
+          "quote": "Last October, Resend had 26 people. 3 founders 2 marketers 2 operators 3 success 3 designers 13 engineers",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 12478,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:11Z"
+        }
+      ],
+      "conflict": true,
+      "researcher": "people"
+    },
+    {
+      "id": "pe24",
+      "block": "people",
+      "statement": "resend.com/careers lists 8 open positions, all Engineering, remote and full-time: Backend Engineer, Platform Engineer, Security Engineer (Platform) and Software Engineer (Trust & Safety), each posted once for Europe and once for Americas. The Y Combinator profile shows Jobs 0.",
+      "sources": [
+        {
+          "url": "https://resend.com/careers",
+          "quote": "Backend Engineer Europe / Remote / Full-time",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9662,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:13Z"
+        },
+        {
+          "url": "https://resend.com/careers",
+          "quote": "Backend Engineer Americas / Remote / Full-time",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9662,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:13Z"
+        },
+        {
+          "url": "https://resend.com/careers",
+          "quote": "Platform Engineer Europe / Remote / Full-time",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9662,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:14Z"
+        },
+        {
+          "url": "https://resend.com/careers",
+          "quote": "Platform Engineer Americas / Remote / Full-time",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9662,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:15Z"
+        },
+        {
+          "url": "https://resend.com/careers",
+          "quote": "Security Engineer, Platform Europe / Remote / Full-time",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9662,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:16Z"
+        },
+        {
+          "url": "https://resend.com/careers",
+          "quote": "Security Engineer, Platform Americas / Remote / Full-time",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9662,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:18Z"
+        },
+        {
+          "url": "https://resend.com/careers",
+          "quote": "Software Engineer, Trust & Safety Americas / Remote / Full-time",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9662,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:19Z"
+        },
+        {
+          "url": "https://resend.com/careers",
+          "quote": "Software Engineer, Trust & Safety Europe / Remote / Full-time",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9662,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:20Z"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Active Company Jobs 0",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14097,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:21Z"
+        }
+      ],
+      "conflict": true,
+      "researcher": "people"
+    },
+    {
+      "id": "pe25",
+      "block": "people",
+      "statement": "Founder locations: the Resend humans page lists Zeno in San Francisco, Bu in São Paulo and Jonni in Portland. Bu Kinoshita's GitHub profile gives his location as around the world; Jonni Lundy's gives Portland, OR.",
+      "sources": [
+        {
+          "url": "https://resend.com/humans",
+          "quote": "Z Zeno San Francisco, USA B Bu São Paulo, Brazil J Jonni Portland, USA",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2859,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:23Z"
+        },
+        {
+          "url": "https://github.com/bukinoshita",
+          "quote": "around the world",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6119,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:24Z"
+        },
+        {
+          "url": "https://github.com/jonnilundy",
+          "quote": "Portland, OR",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5869,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:27Z"
+        }
+      ],
+      "conflict": true,
+      "researcher": "people"
+    },
+    {
+      "id": "pe26",
+      "block": "people",
+      "statement": "The Resend handbook states a flat title structure with a single Software Engineer title and allows staff to use other titles outside the company if they are not misleading.",
+      "sources": [
+        {
+          "url": "https://resend.com/handbook/people/how-we-think-about-titles",
+          "quote": "There's no Junior, Senior, Principal, or Staff Engineer. There's just Software Engineer.",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3845,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:28Z"
+        },
+        {
+          "url": "https://resend.com/handbook/people/how-we-think-about-titles",
+          "quote": "you can use whatever title you want outside of Resend, as long as it's not misleading",
+          "fetched_at": "2026-12-07T10:53:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3845,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:29Z"
+        }
+      ],
+      "researcher": "people"
+    },
+    {
+      "id": "pr1",
+      "block": "traction",
+      "statement": "Resend pricing page lists a Free plan at $0 per month with 3,000 emails per month and a limit of 100 emails per day.",
+      "sources": [
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "$0 / mo 3,000 emails / mo 100 emails a day",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:29Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr2",
+      "block": "traction",
+      "statement": "Resend pricing page lists a Pro plan at $20 per month for 50,000 emails per month, with extra emails at $0.90 per 1,000.",
+      "sources": [
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "$20 / mo 50,000 emails / mo Extra emails: $0.90 / 1,000",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:30Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr3",
+      "block": "traction",
+      "statement": "Resend pricing page lists a Scale plan at $90 per month for 100,000 emails per month, with extra emails at $0.90 per 1,000.",
+      "sources": [
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "$90 / mo 100,000 emails / mo Extra emails: $0.90 / 1,000",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:31Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr4",
+      "block": "traction",
+      "statement": "Resend pricing page lists an Enterprise plan with custom pricing (Contact us), a 99.99% uptime SLA and a custom usage plan.",
+      "sources": [
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "Enterprise Performance at any scale All Scale features 99.99% uptime SLA",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:32Z"
+        },
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "Custom usage plan Enterprise rate limits Contact us",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:32Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr5",
+      "block": "traction",
+      "statement": "Resend pricing page lists paid add-ons in USD: extra domains at $20 per month, dedicated IPs at $30 per month and Single Sign-On at $150 per month.",
+      "sources": [
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "Domains - $20 / mo",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:33Z"
+        },
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "Dedicated IPs - $30 / mo",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:34Z"
+        },
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "Single Sign-On - $150 / mo",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:35Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr6",
+      "block": "traction",
+      "statement": "Resend pricing FAQ states plans are billed monthly with no annual option, and registered nonprofits can apply for 50% off paid plans.",
+      "sources": [
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "No, we only provide monthly plans.",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:35Z"
+        },
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "Registered nonprofits can apply for 50% off paid plans",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:36Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr7",
+      "block": "traction",
+      "statement": "Resend pricing page carries attributed testimonials from named people at companies including MrBeast, Replit, Raycast and Inngest; the Raycast quote names a switch from SendGrid.",
+      "sources": [
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "Bradley Greenwood VP of Engineering at MrBeast",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:38Z"
+        },
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "Amadeo Pellicce Connectors, Agents and Automations Lead at Replit",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:39Z"
+        },
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "Switching over to Resend from SendGrid marked a significant improvement in our email management.",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:40Z"
+        },
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "Dan Farrelly CTO and Co-Founder of Inngest",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:41Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr8",
+      "block": "traction",
+      "statement": "Resend customers page links to 9 case-study pages on 2026-12-07: Raycast, Gumroad, Replit, Tailwind, Liveblocks, Better Auth, Anghami, Paper and Pokedoku.",
+      "sources": [
+        {
+          "url": "https://resend.com/customers",
+          "quote": "Companies of all sizes trust Resend to deliver their most important emails.",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 1291,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:42Z"
+        },
+        {
+          "url": "https://resend.com/customers/raycast",
+          "quote": "How Raycast migrated to Resend",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3214,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:44Z"
+        },
+        {
+          "url": "https://resend.com/customers/gumroad",
+          "quote": "How Gumroad supports creators with Resend",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3528,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:46Z"
+        },
+        {
+          "url": "https://resend.com/customers/replit",
+          "quote": "How Replit Powers Emails for AI Builders",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3010,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:47Z"
+        },
+        {
+          "url": "https://resend.com/customers/tailwind",
+          "quote": "How Tailwind supports builders through email",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2959,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:49Z"
+        },
+        {
+          "url": "https://resend.com/customers/liveblocks",
+          "quote": "How Liveblocks transforms alerts to upsells using Resend",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3477,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:51Z"
+        },
+        {
+          "url": "https://resend.com/customers/better-auth",
+          "quote": "How Better Auth Empowers Authentication Flows with Email",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3990,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:52Z"
+        },
+        {
+          "url": "https://resend.com/customers/anghami",
+          "quote": "How Anghami sends 3M emails every month with Resend",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2756,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:54Z"
+        },
+        {
+          "url": "https://resend.com/customers/paper",
+          "quote": "How Paper earned trust while scaling email",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2707,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:56Z"
+        },
+        {
+          "url": "https://resend.com/customers/pokedoku",
+          "quote": "How Pokedoku sends over 200,000 emails daily using Resend",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3439,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:57Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr9",
+      "block": "traction",
+      "statement": "Each of the 9 case studies names a person at the customer in its byline (for example Thomas Mann, Founder and CEO of Raycast; Ryan Saddi, Engineering Manager at Anghami).",
+      "sources": [
+        {
+          "url": "https://resend.com/customers/raycast",
+          "quote": "authorName=Thomas+Mann&authorTitle=Founder+%26+CEO&companyName=Raycast",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3214,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:58Z"
+        },
+        {
+          "url": "https://resend.com/customers/anghami",
+          "quote": "authorName=Ryan+Saddi&authorTitle=Engineering+Manager&companyName=Anghami",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 2756,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:09:59Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr10",
+      "block": "traction",
+      "statement": "Gumroad (Resend case-study customer): the Gemfile of the antiwork/gumroad GitHub repository lists the resend Ruby gem as a dependency.",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/antiwork/gumroad/main/Gemfile",
+          "quote": "gem \"resend\", \"~> 0.16\"",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 8158,
+            "body": "data"
+          },
+          "verified_at": "2026-12-07T11:10:04Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr11",
+      "block": "traction",
+      "statement": "Replit (Resend case-study customer): Replit documentation lists Resend among its integrations, alongside SendGrid, for sending transactional emails.",
+      "sources": [
+        {
+          "url": "https://docs.replit.com/replitai/integrations",
+          "quote": "Resend : Send transactional emails",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 114955,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:08Z"
+        },
+        {
+          "url": "https://docs.replit.com/replitai/integrations",
+          "quote": "SendGrid : Send transactional emails",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 114955,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:09Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr12",
+      "block": "traction",
+      "statement": "Better Auth (Resend case-study customer): Better Auth email documentation names Resend first in a list of six example email providers.",
+      "sources": [
+        {
+          "url": "https://www.better-auth.com/docs/concepts/email",
+          "quote": "you might consider the following email provider: Resend",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10736,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:13Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr13",
+      "block": "traction",
+      "statement": "Supabase (logo on resend.com/customers): Supabase documentation has a guide for sending emails from Edge Functions with the Resend API.",
+      "sources": [
+        {
+          "url": "https://supabase.com/docs/guides/functions/examples/send-emails",
+          "quote": "Sending emails from Edge Functions using the Resend API",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5393,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:15Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr14",
+      "block": "traction",
+      "statement": "Trigger.dev (logo on resend.com/customers): Trigger.dev documentation has an example of sending an email sequence using Resend.",
+      "sources": [
+        {
+          "url": "https://trigger.dev/docs/guides/examples/resend-email-sequence",
+          "quote": "This example will show you how to send a sequence of emails over several days using Resend with Trigger.dev.",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5328,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:18Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr15",
+      "block": "traction",
+      "statement": "The developer of Anukari wrote in a devlog post that they moved anukari.com email from Resend to Postmark, citing Resend's global suppression list; the post was also submitted to Hacker News.",
+      "sources": [
+        {
+          "url": "https://anukari.com/blog/devlog/abandoning-resend-com-for-email",
+          "quote": "Resend's global suppression list was silently eating my customers' license key emails, so I migrated anukari.com to Postmark for deliverability.",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7361,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:21Z"
+        },
+        {
+          "url": "https://hn.algolia.com/api/v1/search?query=resend.com",
+          "quote": "\"title\":\"Abandoning Resend.com for Email\"",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "social",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 52515,
+            "body": "data"
+          },
+          "verified_at": "2026-12-07T11:10:30Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr16",
+      "block": "traction",
+      "statement": "The resend GitHub organisation page shows 102 repositories.",
+      "sources": [
+        {
+          "url": "https://github.com/orgs/resend/repositories",
+          "quote": "Resend has 102 repositories available.",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15626,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:31Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr17",
+      "block": "traction",
+      "statement": "resend/react-email on GitHub shows 20.0k stars, 1.1k forks and an MIT licence; the newest commit in its default-branch (canary) commit feed is dated 2026-12-04.",
+      "sources": [
+        {
+          "url": "https://github.com/resend/react-email",
+          "quote": "Stars 20.0k stars",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 8690,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:33Z"
+        },
+        {
+          "url": "https://github.com/resend/react-email",
+          "quote": "Forks 1.1k forks",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 8690,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:34Z"
+        },
+        {
+          "url": "https://github.com/resend/react-email",
+          "quote": "Readme MIT license",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 8690,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:35Z"
+        },
+        {
+          "url": "https://github.com/resend/react-email/commits.atom",
+          "quote": "Recent Commits to react-email:canary",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 8475,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:37Z"
+        },
+        {
+          "url": "https://github.com/resend/react-email/commits.atom",
+          "quote": "2026-12-04T20:31:17Z",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 8475,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:38Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr18",
+      "block": "traction",
+      "statement": "resend/resend-node (the Node.js SDK) on GitHub shows 993 stars and an MIT licence; the newest commit in its default-branch (canary) commit feed is dated 2026-12-04.",
+      "sources": [
+        {
+          "url": "https://github.com/resend/resend-node",
+          "quote": "Stars 993 stars",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10358,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:39Z"
+        },
+        {
+          "url": "https://github.com/resend/resend-node",
+          "quote": "Readme MIT license",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10363,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:40Z"
+        },
+        {
+          "url": "https://github.com/resend/resend-node/commits.atom",
+          "quote": "Recent Commits to resend-node:canary",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7993,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:41Z"
+        },
+        {
+          "url": "https://github.com/resend/resend-node/commits.atom",
+          "quote": "2026-12-04T21:11:01Z",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7993,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:42Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr19",
+      "block": "traction",
+      "statement": "The resend npm package recorded 18,254,212 downloads in the week 2026-11-30 to 2026-12-06, against 1,394,266 in the week 2025-11-30 to 2025-12-06.",
+      "sources": [
+        {
+          "url": "https://api.npmjs.org/downloads/point/2026-11-30:2026-12-06/resend",
+          "quote": "\"downloads\":18254212",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 81,
+            "body": "data",
+            "liveness": "undetermined — client-rendered host serves one shell for every path, so a dead sub-path cannot be distinguished from a live one"
+          },
+          "verified_at": "2026-12-07T11:10:47Z"
+        },
+        {
+          "url": "https://api.npmjs.org/downloads/point/2025-11-30:2025-12-06/resend",
+          "quote": "\"downloads\":1394266",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 80,
+            "body": "data",
+            "liveness": "undetermined — client-rendered host serves one shell for every path, so a dead sub-path cannot be distinguished from a live one"
+          },
+          "verified_at": "2026-12-07T11:10:47Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr20",
+      "block": "traction",
+      "statement": "Launch HN: Resend (YC W23) was posted on Hacker News on 2023-06-13 and has 432 points and 270 comments.",
+      "sources": [
+        {
+          "url": "https://hn.algolia.com/api/v1/search?query=resend.com",
+          "quote": "\"num_comments\":270,\"objectID\":\"36309120\",\"points\":432",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "social",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 52515,
+            "body": "data"
+          },
+          "verified_at": "2026-12-07T11:10:50Z"
+        },
+        {
+          "url": "https://hn.algolia.com/api/v1/search?query=resend.com",
+          "quote": "\"created_at\":\"2023-06-13T12:16:25Z\"",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "social",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 52515,
+            "body": "data"
+          },
+          "verified_at": "2026-12-07T11:10:52Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr21",
+      "block": "traction",
+      "statement": "Resend careers page lists 8 open positions on 2026-12-07, all in Engineering, all remote and full-time, each posted once for Europe and once for the Americas; the Ashby job-board API returns the same 8 postings, the earliest published 2026-06-03.",
+      "sources": [
+        {
+          "url": "https://resend.com/careers",
+          "quote": "Backend Engineer Europe / Remote / Full-time Backend Engineer Americas / Remote / Full-time",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9662,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:53Z"
+        },
+        {
+          "url": "https://resend.com/careers",
+          "quote": "Software Engineer, Trust & Safety Americas / Remote / Full-time",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9662,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:54Z"
+        },
+        {
+          "url": "https://api.ashbyhq.com/posting-api/job-board/resend",
+          "quote": "\"publishedAt\":\"2026-06-03T19:42:23.141+00:00\"",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 81413,
+            "body": "data",
+            "liveness": "undetermined — client-rendered host serves one shell for every path, so a dead sub-path cannot be distinguished from a live one"
+          },
+          "verified_at": "2026-12-07T11:10:56Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr22",
+      "block": "traction",
+      "statement": "Resend about page states the company started from an open source project in 2022 and launched its email sending platform in 2023, joining Y Combinator's winter batch.",
+      "sources": [
+        {
+          "url": "https://resend.com/about",
+          "quote": "Resend started with an open source project in 2022.",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:58Z"
+        },
+        {
+          "url": "https://resend.com/about",
+          "quote": "In 2023, we launched an entire email sending platform and joined Y Combinator's winter batch.",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:10:59Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr23",
+      "block": "market",
+      "statement": "Resend describes itself as email for developers that delivers transactional and marketing emails at scale, and as a modern email sending platform.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Resend · Email for developers",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:01Z"
+        },
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:02Z"
+        },
+        {
+          "url": "https://resend.com/about",
+          "quote": "Building the modern email sending platform",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5433,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:04Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr24",
+      "block": "market",
+      "statement": "Resend defines its two email categories by API: transactional email via the /emails API and marketing email via the /broadcasts API.",
+      "sources": [
+        {
+          "url": "https://resend.com/pricing",
+          "quote": "transactional emails are emails sent using the /emails API, while marketing emails are sent using the /broadcasts API",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16030,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:05Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr25",
+      "block": "market",
+      "statement": "In its 2023 Launch HN post the founder described Resend as an email sending platform focused on developer experience.",
+      "sources": [
+        {
+          "url": "https://hn.algolia.com/api/v1/search?query=resend.com",
+          "quote": "building a modern email sending platform focused on providing the best developer experience",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "social",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 52515,
+            "body": "data"
+          },
+          "verified_at": "2026-12-07T11:11:07Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr26",
+      "block": "market",
+      "statement": "Technavio (report page, published May 2026) states the transactional and marketing emails market was USD 23,664.8 million in 2025, with a 14.8% CAGR for 2026-2030. The report is sold (Buy Now, 294 pages).",
+      "sources": [
+        {
+          "url": "https://www.technavio.com/report/transactional-and-marketing-emails-market-industry-analysis",
+          "quote": "The Transactional Anding Emails Market size was valued at USD 23664.8 million in 2025 growing at a CAGR of 14.8% during the forecast period (2026-2030).",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 50915,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:13Z"
+        },
+        {
+          "url": "https://www.technavio.com/report/transactional-and-marketing-emails-market-industry-analysis",
+          "quote": "Published: May 2026 294 Pages SKU: IRTNTR46574 Buy Now",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 50915,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:18Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr27",
+      "block": "market",
+      "statement": "Technavio (press release, 2024-11-18) states the transactional and marketing emails market will grow by USD 16.59 billion over 2024-2028. The release promotes a sold report.",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/transactional-landing-emails-market-to-grow-by-usd-16-59-billion-2024-2028-driven-by-email-marketing-engagement-with-ai-shaping-market-trends---technavio-302308040.html",
+          "quote": "Transactional Landing Emails Market to Grow by USD 16.59 Billion (2024-2028)",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 25625,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:24Z"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/transactional-landing-emails-market-to-grow-by-usd-16-59-billion-2024-2028-driven-by-email-marketing-engagement-with-ai-shaping-market-trends---technavio-302308040.html",
+          "quote": "2024-11-18T22:30:00Z",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 25625,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:25Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr28",
+      "block": "market",
+      "statement": "ResearchAndMarkets.com (press release, 2025-02-26) states the global transactional and marketing e-mails market was US$43.2 billion in 2024 and projects US$85 billion by 2030 (12% CAGR). The report is sold through ResearchAndMarkets.com.",
+      "sources": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2025/02/26/3032704/0/en/Trends-Shaping-the-Transactional-Marketing-E-Mails-Industry-2025-2030-GDPR-and-Data-Privacy-Regulations-Driving-Adoption-of-Compliant-E-Mail-Marketing-Solutions.html",
+          "quote": "The global market for Transactional and Marketing E-Mails was valued at US$43.2 Billion in 2024 and is projected to reach US$85 Billion by 2030",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16042,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:29Z"
+        },
+        {
+          "url": "https://www.globenewswire.com/news-release/2025/02/26/3032704/0/en/Trends-Shaping-the-Transactional-Marketing-E-Mails-Industry-2025-2030-GDPR-and-Data-Privacy-Regulations-Driving-Adoption-of-Compliant-E-Mail-Marketing-Solutions.html",
+          "quote": "has been added to ResearchAndMarkets.com's offering",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16042,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:29Z"
+        },
+        {
+          "url": "https://www.globenewswire.com/news-release/2025/02/26/3032704/0/en/Trends-Shaping-the-Transactional-Marketing-E-Mails-Industry-2025-2030-GDPR-and-Data-Privacy-Regulations-Driving-Adoption-of-Compliant-E-Mail-Marketing-Solutions.html",
+          "quote": "Dublin, Feb. 26, 2025",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16042,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:30Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr29",
+      "block": "market",
+      "statement": "Market Intelo (report page, base year 2025, no publication date shown) states the transactional email platform market was $2.1 billion in 2025 and projects $7.8 billion by 2034 (14.2% CAGR). The report is sold (Purchase Premium Report).",
+      "sources": [
+        {
+          "url": "https://marketintelo.com/report/transactional-email-platform-market",
+          "quote": "The Transactional Email Platform market was valued at $2.1 billion in 2025 and is projected to reach $7.8 billion by 2034, growing at 14.2% CAGR.",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 75298,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:35Z"
+        },
+        {
+          "url": "https://marketintelo.com/report/transactional-email-platform-market",
+          "quote": "Purchase Premium Report",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 75298,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:36Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr30",
+      "block": "market",
+      "statement": "Market Research Future (report page, last updated 2026-12-01) states the email marketing market was USD 12.6 billion in 2025 and projects USD 37.3 billion by 2035 (11.40% CAGR). The report is sold (single user, multiple and enterprise licences).",
+      "sources": [
+        {
+          "url": "https://www.marketresearchfuture.com/reports/email-marketing-market-7426",
+          "quote": "2025 Market Size USD 12.6 Billion 2035 Market Size USD 37.3 Billion",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 42161,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:41Z"
+        },
+        {
+          "url": "https://www.marketresearchfuture.com/reports/email-marketing-market-7426",
+          "quote": "Last Updated: December 01, 2026",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 42161,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:42Z"
+        },
+        {
+          "url": "https://www.marketresearchfuture.com/reports/email-marketing-market-7426",
+          "quote": "Buy Now Purchase Options Single User Multiple License Enterprise User",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 42161,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:44Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "pr31",
+      "block": "market",
+      "statement": "Spread of third-party figures above: from $2.1 billion (Market Intelo, transactional email platforms, 2025) to US$43.2 billion (ResearchAndMarkets.com, transactional and marketing e-mails, 2024); the four publishers use four different market scopes.",
+      "sources": [
+        {
+          "url": "https://marketintelo.com/report/transactional-email-platform-market",
+          "quote": "valued at $2.1 billion in 2025",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 75298,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:45Z"
+        },
+        {
+          "url": "https://www.globenewswire.com/news-release/2025/02/26/3032704/0/en/Trends-Shaping-the-Transactional-Marketing-E-Mails-Industry-2025-2030-GDPR-and-Data-Privacy-Regulations-Driving-Adoption-of-Compliant-E-Mail-Marketing-Solutions.html",
+          "quote": "valued at US$43.2 Billion in 2024",
+          "fetched_at": "2026-12-07T10:52:01Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16042,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:47Z"
+        }
+      ],
+      "researcher": "product"
+    },
+    {
+      "id": "cm1",
+      "block": "competitors",
+      "ring": 1,
+      "statement": "Postmark describes itself as an email delivery service for developers sending transactional and marketing email; its site carries a Postmark vs. Resend comparison page. ActiveCampaign announced its acquisition of Postmark and DMARC Digests on 3 May 2022, per ActiveCampaign and Postmark.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:48Z"
+        },
+        {
+          "url": "https://postmarkapp.com/",
+          "quote": "Postmark is a fast and reliable email delivery service for developers.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 12274,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:51Z"
+        },
+        {
+          "url": "https://postmarkapp.com/compare/resend-alternative",
+          "quote": "Postmark vs. Resend: a detailed comparison for 2026",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 19531,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:52Z"
+        },
+        {
+          "url": "https://www.activecampaign.com/news/press-releases/activecampaign-acquires-postmark",
+          "quote": "ActiveCampaign acquires Postmark and DMARC Digests",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 12873,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:55Z"
+        },
+        {
+          "url": "https://postmarkapp.com/blog/postmark-and-dmarc-digests-acquired-by-activecampaign",
+          "quote": "Postmark and DMARC Digests have been acquired by ActiveCampaign",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14571,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:55Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm2",
+      "block": "competitors",
+      "ring": 1,
+      "statement": "SendGrid describes itself as an email API and marketing campaigns platform sold through Twilio. Twilio completed its acquisition of SendGrid on 1 February 2019, in a transaction valued at approximately $3 billion, per Twilio.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:11:56Z"
+        },
+        {
+          "url": "https://sendgrid.com/",
+          "quote": "SendGrid Email API and Email Marketing Campaigns | Twilio",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 30923,
+            "body": "markup",
+            "liveness": "undetermined — client-rendered host serves one shell for every path, so a dead sub-path cannot be distinguished from a live one"
+          },
+          "verified_at": "2026-12-07T11:12:09Z"
+        },
+        {
+          "url": "https://www.twilio.com/en-us/press/releases/twilio-completes-acquisition-sendgrid",
+          "quote": "This transaction is valued at approximately $3 billion.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 36232,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:19Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm3",
+      "block": "competitors",
+      "ring": 1,
+      "statement": "Mailgun describes itself as transactional email APIs for developers to send, receive and track email; its site carries a Resend alternatives comparison page. Sinch announced on 30 September 2021 an agreement to acquire Pathwire (Mailgun, Mailjet, Email on Acid) from Thoma Bravo, at an enterprise value of approximately USD 1.9 billion, per Sinch.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:20Z"
+        },
+        {
+          "url": "https://www.mailgun.com/",
+          "quote": "Powerful Transactional Email APIs that enable you to send, receive, and track emails, built with developers in mind.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7849,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:23Z"
+        },
+        {
+          "url": "https://www.mailgun.com/compare/resend-alternatives/",
+          "quote": "Best Resend Alternatives for Developers",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16324,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:23Z"
+        },
+        {
+          "url": "https://sinch.com/news/sinch-acquires-mailgun-and-mailjet/",
+          "quote": "this corresponds to an enterprise value of approximately USD 1.9 billion",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 11105,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:27Z"
+        },
+        {
+          "url": "https://www.thomabravo.com/press-releases/sinch-acquires-pathwire-the-leading-email-delivery-platform-from-thoma-bravo",
+          "quote": "Sinch acquires Pathwire, the leading email delivery platform, from Thoma Bravo",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15309,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:30Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm4",
+      "block": "competitors",
+      "ring": 1,
+      "statement": "MailerSend describes itself as an email sending service used through an API or SMTP; Courier's Resend alternatives page lists it as a transactional email and SMS API from the MailerLite team.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:31Z"
+        },
+        {
+          "url": "https://www.mailersend.com/",
+          "quote": "streamline your email sending process with API or SMTP",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 16821,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:36Z"
+        },
+        {
+          "url": "https://www.courier.com/integrations/alternatives/resend",
+          "quote": "MailerSend is a developer-focused transactional email and SMS API from the MailerLite team",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 12848,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:38Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm5",
+      "block": "competitors",
+      "ring": 1,
+      "statement": "Mailtrap describes itself as sending transactional, bulk and marketing email via API or SMTP, with inbound email and a test sandbox, and states 150,000+ monthly active users.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:39Z"
+        },
+        {
+          "url": "https://mailtrap.io/",
+          "quote": "Send transactional, bulk, and marketing emails via API or SMTP, receive inbound email, and test in a sandbox first.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 13420,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:43Z"
+        },
+        {
+          "url": "https://mailtrap.io/",
+          "quote": "Trusted by 150,000+ monthly active users.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 13420,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:44Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm6",
+      "block": "competitors",
+      "ring": 1,
+      "statement": "Plunk describes itself as an open-source, self-hostable transactional email platform priced per email in euros.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:45Z"
+        },
+        {
+          "url": "https://www.useplunk.com/",
+          "quote": "Plunk — Open-Source Transactional Email Platform",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7777,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:47Z"
+        },
+        {
+          "url": "https://www.useplunk.com/",
+          "quote": "Open-source and self-hostable, €0.001 per email, no contact limits.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 7777,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:48Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm7",
+      "block": "competitors",
+      "ring": 1,
+      "statement": "Lettermint (Netherlands) describes itself as a European transactional email service with API, SMTP and SDKs, hosted in the EU; it surfaced through the German-language search via the European Alternatives category page for transactional email services.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:48Z"
+        },
+        {
+          "url": "https://lettermint.co/",
+          "quote": "Lettermint is a European transactional email service running on its own infrastructure, exclusively in the EU.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 26725,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:51Z"
+        },
+        {
+          "url": "https://european-alternatives.eu/de/kategorie/transaktions-e-mail-dienste",
+          "quote": "Lettermint ist ein europäischer Anbieter von Transaktions-E-Mails",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6187,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:53Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm9",
+      "block": "competitors",
+      "ring": 1,
+      "statement": "EmailLabs (Poland) describes itself in Polish as a cloud email API and SMTP service; it surfaced through the German-language search via the European Alternatives category page.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:12:54Z"
+        },
+        {
+          "url": "https://www.emaillabs.io/",
+          "quote": "email API i SMTP w chmurze cloud",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 9159,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:02Z"
+        },
+        {
+          "url": "https://european-alternatives.eu/de/kategorie/transaktions-e-mail-dienste",
+          "quote": "EmailLabs ist ein transaktionaler E-Mail-Dienst aus Polen.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6182,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:02Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm10",
+      "block": "competitors",
+      "ring": 2,
+      "statement": "Amazon SES, an AWS cloud-provider service, describes itself as an email service for developers to send email from any application; Supabase Auth documentation lists AWS SES next to Resend as a custom SMTP provider.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:03Z"
+        },
+        {
+          "url": "https://aws.amazon.com/ses/",
+          "quote": "allows developers to send email from within any application",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 18451,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:06Z"
+        },
+        {
+          "url": "https://supabase.com/docs/guides/auth/auth-smtp",
+          "quote": "A non-exhaustive list of services that work with Supabase Auth is: Resend AWS SES Postmark Twilio SendGrid ZeptoMail Brevo",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14704,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:07Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm11",
+      "block": "competitors",
+      "ring": 2,
+      "statement": "Cloudflare Email Service, from a cloud and edge provider, describes itself as sending transactional email and routing incoming email, available on Workers Free and Workers Paid plans.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:08Z"
+        },
+        {
+          "url": "https://developers.cloudflare.com/email-service/",
+          "quote": "Send transactional email and route incoming email with Cloudflare Email Service.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 5808,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:10Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm12",
+      "block": "competitors",
+      "ring": 2,
+      "statement": "Mailchimp, a marketing-email platform, sells a transactional email and SMS product for event-based notifications.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:11Z"
+        },
+        {
+          "url": "https://mailchimp.com/features/transactional-email/",
+          "quote": "Use Mailchimp transactional email and SMS to send event-based notifications",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 31259,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:18Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm13",
+      "block": "competitors",
+      "ring": 2,
+      "statement": "Brevo (France) describes itself as a customer engagement platform covering email and SMS marketing, CRM and transactional email, and markets an email API to developers in German; it surfaced in the German- and French-language searches.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:19Z"
+        },
+        {
+          "url": "https://www.brevo.com/",
+          "quote": "email and SMS marketing, automation, CRM, live chat, and transactional email",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 8441,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:21Z"
+        },
+        {
+          "url": "https://www.brevo.com/de/features/email-api/",
+          "quote": "Kostenlose E-Mail API für Entwickler:innen",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 22879,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:22Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm14",
+      "block": "competitors",
+      "ring": 2,
+      "statement": "Mailjet describes itself as marketing and transactional email software with developer email APIs, and markets a free email API for developers in French; Mailjet was part of the Pathwire portfolio Sinch agreed to acquire in 2021, per Sinch.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:23Z"
+        },
+        {
+          "url": "https://www.mailjet.com/",
+          "quote": "Design, deliver, and automate marketing & transactional emails together with built-in deliverability, GDPR compliance, and developer-ready email APIs",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10391,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:26Z"
+        },
+        {
+          "url": "https://www.mailjet.com/fr/email-api/",
+          "quote": "Service gratuit d'email API pour développeurs",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15334,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:27Z"
+        },
+        {
+          "url": "https://sinch.com/news/sinch-acquires-mailgun-and-mailjet/",
+          "quote": "Sinch has entered an agreement to acquire the Pathwire portfolio, including Mailgun, Mailjet, & Email on Acid",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-third",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 11105,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:28Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm15",
+      "block": "competitors",
+      "ring": 2,
+      "statement": "Loops describes itself as an email platform for SaaS teams sending marketing, product and transactional email from one contact record; Y Combinator lists Loops as founded in 2022 and Resend as founded in 2023.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:28Z"
+        },
+        {
+          "url": "https://loops.so/",
+          "quote": "Send marketing, product, and transactional email from one contact record.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10489,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:31Z"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/loops",
+          "quote": "Email sending for software companies",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10673,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:33Z"
+        },
+        {
+          "url": "https://www.ycombinator.com/companies/resend",
+          "quote": "Founded in 2023 by Bu Kinoshita and Zeno Rocha",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14197,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:34Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm16",
+      "block": "competitors",
+      "ring": 2,
+      "statement": "Postfix, an open-source mail server, is the self-hosted in-house SMTP route a team can run instead of a sending API.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:35Z"
+        },
+        {
+          "url": "https://www.postfix.org/",
+          "quote": "Postfix attempts to be fast, easy to administer, and secure.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 3736,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:37Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm17",
+      "block": "competitors",
+      "ring": 2,
+      "statement": "Supabase, a platform Resend integrates with, documents custom SMTP for Supabase Auth and names Resend, AWS SES, Postmark, Twilio SendGrid, ZeptoMail and Brevo as services that work with it.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:38Z"
+        },
+        {
+          "url": "https://supabase.com/docs/guides/auth/auth-smtp",
+          "quote": "Send emails with custom SMTP",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14704,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:39Z"
+        },
+        {
+          "url": "https://supabase.com/docs/guides/auth/auth-smtp",
+          "quote": "A non-exhaustive list of services that work with Supabase Auth is: Resend AWS SES Postmark Twilio SendGrid ZeptoMail Brevo",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 14704,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:40Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm18",
+      "block": "competitors",
+      "ring": 3,
+      "statement": "Courier describes itself as a customer messaging platform across email, SMS, push, in-app and Slack; it publishes a page of 12 Resend alternatives. Courier raised $35 million, per TechCrunch (June 2022).",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:41Z"
+        },
+        {
+          "url": "https://www.courier.com/",
+          "quote": "Courier is the customer messaging platform for humans and AI agents",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 31618,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:41Z"
+        },
+        {
+          "url": "https://www.courier.com/integrations/alternatives/resend",
+          "quote": "12 Best Resend Alternatives & Competitors",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 12848,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:42Z"
+        },
+        {
+          "url": "https://techcrunch.com/2022/06/22/courier-lands-35m-to-build-a-service-for-app-notifications/",
+          "quote": "has raised $35 million in a venture funding round",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "press",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10001,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:43Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm19",
+      "block": "competitors",
+      "ring": 3,
+      "statement": "Knock describes itself as customer engagement infrastructure for cross-channel lifecycle and transactional messaging.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:44Z"
+        },
+        {
+          "url": "https://knock.app/",
+          "quote": "Ship cross-channel lifecycle and transactional messaging from your favorite agent.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 13056,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:47Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm20",
+      "block": "competitors",
+      "ring": 3,
+      "statement": "Novu describes itself as open-source notification infrastructure reaching customers across in-app, email, SMS, push and chat channels through one API.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:48Z"
+        },
+        {
+          "url": "https://novu.co/",
+          "quote": "Novu is the open-source notification and agent communication infrastructure.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 10170,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:58Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm21",
+      "block": "competitors",
+      "ring": 3,
+      "statement": "Customer.io describes itself as a customer engagement platform for journeys across email, push, SMS, WhatsApp and in-app; Courier's Resend alternatives page lists it.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:13:59Z"
+        },
+        {
+          "url": "https://customer.io/",
+          "quote": "Customer.io is a customer engagement platform for creating personalized journeys",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6222,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:14:03Z"
+        },
+        {
+          "url": "https://www.courier.com/integrations/alternatives/resend",
+          "quote": "Customer.io is a lifecycle messaging platform with deep behavioral segmentation",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 12848,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:14:05Z"
+        }
+      ],
+      "researcher": "competitors"
+    },
+    {
+      "id": "cm22",
+      "block": "competitors",
+      "ring": 3,
+      "statement": "rapidmail (Germany) describes itself as GDPR-compliant newsletter software from Germany; the German-language European Alternatives category page lists it as a transactional email service hosted in Germany.",
+      "sources": [
+        {
+          "url": "https://resend.com/",
+          "quote": "Deliver transactional and marketing emails at scale.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15712,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:14:06Z"
+        },
+        {
+          "url": "https://www.rapidmail.de/",
+          "quote": "Das DSGVO-konforme Newsletter-Tool aus Deutschland",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "primary-self",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 15489,
+            "body": "markup",
+            "liveness": "undetermined — client-rendered host serves one shell for every path, so a dead sub-path cannot be distinguished from a live one"
+          },
+          "verified_at": "2026-12-07T11:14:09Z"
+        },
+        {
+          "url": "https://european-alternatives.eu/de/kategorie/transaktions-e-mail-dienste",
+          "quote": "rapidmail ist ein deutscher Transaktions-E-Mail-Dienst. Der Dienst wird in Deutschland gehostet.",
+          "fetched_at": "2026-12-07T10:52:51Z",
+          "source_class": "aggregator",
+          "verification": {
+            "outcome": "verified",
+            "status": 200,
+            "chars": 6199,
+            "body": "markup"
+          },
+          "verified_at": "2026-12-07T11:14:09Z"
+        }
+      ],
+      "researcher": "competitors"
+    }
+  ],
+  "gaps": [
+    {
+      "item": "USPTO RESEND mark serial 98034795: registration number, filing date (9 Jun 2023), registration date (14 Jan 2025) and first-use date (4 Jan 2023) as shown on the TSDR status page",
+      "kind": "blocked",
+      "searched": [
+        "https://tsdr.uspto.gov/statusview/sn98034795 (read once; repeat fetches by the verifier returned HTTP 403)"
+      ]
+    },
+    {
+      "item": "Delaware Division of Corporations entity record for Plus Five Five, Inc. (file number, status)",
+      "kind": "blocked",
+      "searched": [
+        "https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx (HTTP 403)"
+      ]
+    },
+    {
+      "item": "Officers and directors of Plus Five Five, Inc. from the Delaware registry",
+      "kind": "not-checkable",
+      "searched": [
+        "Delaware's public entity search does not publish officers or directors"
+      ]
+    },
+    {
+      "item": "SEC EDGAR Form D filings for Plus Five Five, Inc. or Resend",
+      "kind": "not-found",
+      "searched": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?company=resend&type=D (No matching companies)",
+        "https://www.sec.gov/cgi-bin/browse-edgar?company=plus+five+five&type=D (No matching companies)",
+        "https://www.sec.gov/cgi-bin/browse-edgar?company=plus+five (No matching companies)",
+        "https://efts.sec.gov/LATEST/search-index?q=%22Plus%20Five%20Five%22&forms=D (0 hits)"
+      ]
+    },
+    {
+      "item": "OpenCorporates record for Plus Five Five, Inc.",
+      "kind": "blocked",
+      "searched": [
+        "https://opencorporates.com/companies?q=plus+five+five (HTTP 403)"
+      ]
+    },
+    {
+      "item": "Certificate transparency history for resend.com (earliest certificate)",
+      "kind": "blocked",
+      "searched": [
+        "https://crt.sh/?q=resend.com&output=json (HTTP 502, two attempts)"
+      ]
+    },
+    {
+      "item": "SV Angel's own portfolio page listing Resend",
+      "kind": "not-found",
+      "searched": [
+        "https://svangel.com/portfolio (served HTML contains no 'Resend')",
+        "https://svangel.com/ (no 'Resend')"
+      ]
+    },
+    {
+      "item": "Basecase's own portfolio list including Resend",
+      "kind": "not-found",
+      "searched": [
+        "https://basecase.vc/ and its portfolio data file https://basecase.vc/portfolio.js (no 'resend' entry)"
+      ]
+    },
+    {
+      "item": "News-outlet coverage of the December 2024 Series A",
+      "kind": "not-found",
+      "searched": [
+        "web search: Resend $18 million Series A Andreessen Horowitz December 2024 (results were Resend, a16z and aggregator pages)"
+      ]
+    },
+    {
+      "item": "Lead investor of the 2023 seed round",
+      "kind": "not-found",
+      "searched": [
+        "https://resend.com/blog/resend-raises-3m-seed-round",
+        "https://techcrunch.com/2023/07/18/developer-focused-email-platform-resend-raises-3m/",
+        "https://resend.com/handbook/company/how-we-got-here"
+      ]
+    },
+    {
+      "item": "Rounds behind CB Insights' count of 5 rounds (beyond seed and Series A)",
+      "kind": "not-found",
+      "searched": [
+        "https://www.cbinsights.com/company/resend/financials (the Series A row is readable without login; other rows are not)",
+        "https://resend.com/handbook/company/how-we-got-here",
+        "https://tracxn.com/d/companies/resend/__YbYT3aYP6TVx8yBNOc10TTaG6NGPu4hRB9R82WzUZF4"
+      ]
+    },
+    {
+      "item": "Employer-side confirmation of Bu Kinoshita's employment at WorkOS (first engineering hire)",
+      "kind": "not-found",
+      "searched": [
+        "web search: \"Bu Kinoshita\" WorkOS",
+        "https://workos.com/blog/series-b",
+        "GitHub API contributors for workos/workos-node, workos-ruby, workos-python (no bukinoshita entry returned)"
+      ]
+    },
+    {
+      "item": "A $500M (or other) valuation for WorkOS at its Series B, as stated in Bu Kinoshita's YC bio",
+      "kind": "not-found",
+      "searched": [
+        "https://workos.com/blog/series-b",
+        "https://techcrunch.com/2022/06/01/workos-raises-80m-to-add-enterprise-features-like-sso-to-apps/",
+        "web search: WorkOS Series B valuation"
+      ]
+    },
+    {
+      "item": "Employer-side confirmation of Zeno Rocha's roles at Globo, Petrobras and Caos! Design (2009-2012)",
+      "kind": "not-found",
+      "searched": [
+        "web search limited to liferay.com, liferay.dev, workos.com",
+        "globo.com and petrobras.com.br not searched"
+      ]
+    },
+    {
+      "item": "WorkOS-hosted statement of Zeno Rocha's title (VP of Developer Experience); the WorkOS blog page shows his name as author without a title",
+      "kind": "not-found",
+      "searched": [
+        "https://workos.com/blog/the-founders-guide-to-developer-led-growth",
+        "web search: workos.com blog Zeno Rocha Developer Experience"
+      ]
+    },
+    {
+      "item": "Product Hunt rankings (#1 and #4) for Taskr and Secret",
+      "kind": "blocked",
+      "searched": [
+        "https://www.producthunt.com/products/taskr (HTTP 403)"
+      ]
+    },
+    {
+      "item": "LinkedIn profiles of Zeno Rocha, Bu Kinoshita and Jonni Lundy (titles and dates as given there)",
+      "kind": "blocked",
+      "searched": [
+        "https://www.linkedin.com/in/jonnilundy (login wall for automated clients)"
+      ]
+    },
+    {
+      "item": "Bu Kinoshita's career history before WorkOS and dates of his WorkOS tenure",
+      "kind": "not-found",
+      "searched": [
+        "https://bukinoshita.com",
+        "https://api.github.com/users/bukinoshita",
+        "https://resend.com/humans/bu-kinoshita",
+        "https://www.ycombinator.com/companies/resend"
+      ]
+    },
+    {
+      "item": "Jonni Lundy's career between Liferay (2016-2017 on WeDeploy/Developer Relations) and Resend (Jan 2023)",
+      "kind": "not-found",
+      "searched": [
+        "https://jonnilundy.com",
+        "https://jonnilundy.com/thoughts/why-i-do-it",
+        "https://resend.com/humans/jonni-lundy",
+        "web search: \"Jonni Lundy\" before Resend"
+      ]
+    },
+    {
+      "item": "Zeno Rocha's self-description as among the top 20 most active GitHub users at age 22",
+      "kind": "not-checkable",
+      "searched": [
+        "https://zenorocha.com/about (source of the statement); no dated public ranking archive identified"
+      ]
+    },
+    {
+      "item": "React Conf 2025 talk by Zeno Rocha: third-party schedule entry with year",
+      "kind": "not-found",
+      "searched": [
+        "https://conf.react.dev/ (speaker list shows his name but no year on the cited text; not cited)"
+      ]
+    },
+    {
+      "item": "GitHub repository creation dates, last-push dates and archived flags for dracula/dracula-theme, zenorocha/clipboard.js, resend/react-email, bukinoshita/taskr and bukinoshita/secret (read once from api.github.com, then HTTP 403 rate limit on re-verification; repo HTML pages show no quotable date or archived banner)",
+      "kind": "blocked",
+      "searched": [
+        "https://api.github.com/repos/dracula/dracula-theme",
+        "https://api.github.com/repos/zenorocha/clipboard.js",
+        "https://api.github.com/repos/resend/react-email",
+        "https://api.github.com/repos/bukinoshita/taskr",
+        "https://api.github.com/repos/bukinoshita/secret"
+      ]
+    },
+    {
+      "item": "Marketing-email (Broadcasts) plan prices by contact count: the pricing page has a Marketing emails toggle, but the contact-tier prices are not in the server-rendered HTML.",
+      "kind": "not-checkable",
+      "searched": [
+        "https://resend.com/pricing (raw HTML via curl, grep for contacts tiers)"
+      ]
+    },
+    {
+      "item": "Full named-customer logo list: resend.com/customers carries 165 distinct logo names (e.g. Decathlon, eBay, GitHub, LinkedIn, Warner Bros, Supabase) counted from image alt attributes in raw HTML on 2026-12-07; alt text is stripped by fetch_verify, so the list cannot be quote-verified.",
+      "kind": "not-checkable",
+      "searched": [
+        "https://resend.com/customers (raw HTML, img alt attributes)"
+      ]
+    },
+    {
+      "item": "Liveblocks (case-study customer) mentioning Resend on its own site: not found on the one page checked.",
+      "kind": "not-found",
+      "searched": [
+        "https://liveblocks.io/docs/products/notifications/email-notifications",
+        "https://liveblocks.io/docs/guides/how-to-send-email-notifications-using-resend (HTTP 500)"
+      ]
+    },
+    {
+      "item": "Raycast, Tailwind, Anghami, Paper, Pokedoku mentioning Resend on their own sites: not checked within the fetch budget.",
+      "kind": "not-checkable",
+      "searched": []
+    },
+    {
+      "item": "Third-party market sizing for an email API / developer email segment specifically: no report with that scope found.",
+      "kind": "not-found",
+      "searched": [
+        "web search: email API market size report USD billion",
+        "web search: transactional email market size report billion CAGR"
+      ]
+    },
+    {
+      "item": "Exact GitHub API figures (react-email 20,042 stars and pushed_at 2026-12-06T00:12:06Z; resend-node 993 stars and pushed_at 2026-12-07T04:50:07Z; org public_repos 102; on the first API page of 100 repos, 71 MIT, 1 GPL-2.0, 28 with no detected licence) were read from api.github.com but could not be re-verified: the unauthenticated API rate limit (60/hour) returned blocked during fetch_verify. Rounded github.com figures are used instead.",
+      "kind": "blocked",
+      "searched": [
+        "https://api.github.com/orgs/resend/repos?per_page=100",
+        "https://api.github.com/orgs/resend",
+        "https://api.github.com/repos/resend/react-email",
+        "https://api.github.com/repos/resend/resend-node"
+      ]
+    },
+    {
+      "item": "Hacker News Algolia hit count for resend.com: read as 76, then 77 minutes later; dropped as not stable enough to verify.",
+      "kind": "not-checkable",
+      "searched": [
+        "https://hn.algolia.com/api/v1/search?query=resend.com"
+      ]
+    },
+    {
+      "item": "Customer-country breakdown and customer count: not published on the pages checked.",
+      "kind": "not-found",
+      "searched": [
+        "https://resend.com/customers",
+        "https://resend.com/pricing",
+        "https://resend.com/about",
+        "https://resend.com/"
+      ]
+    },
+    {
+      "item": "Scaleway Transactional Email (TEM), France: listed on the German-language European Alternatives page; its own page returned HTTP 403 to automated fetch, so no self-description was quoted and it was not placed in a ring.",
+      "kind": "blocked",
+      "searched": [
+        "https://www.scaleway.com/en/transactional-email-tem/",
+        "https://www.scaleway.com/fr/transactional-email-tem/",
+        "French-language web search: API email transactionnel pour développeurs hébergé en France"
+      ]
+    },
+    {
+      "item": "Sweego (France), surfaced by the French- and German-language searches; its site describes it as a European email and SMS sending platform for developers via API or SMTP. Its quotes verified on the first fetch_verify run, then www.sweego.io refused connections on the re-run, so it was not placed in a ring.",
+      "kind": "blocked",
+      "searched": [
+        "https://www.sweego.io/",
+        "https://www.sweego.io/fr",
+        "https://european-alternatives.eu/de/kategorie/transaktions-e-mail-dienste"
+      ]
+    },
+    {
+      "item": "Loops funding: a $3.2M seed round is reported by Technical.ly; the article returned a Cloudflare challenge (HTTP 403), so the figure is not cited.",
+      "kind": "blocked",
+      "searched": [
+        "https://technical.ly/startups/email-tech-startup-loops-raised-3-2m-in-early-stage-funding",
+        "web search: Loops.so raises funding round"
+      ]
+    },
+    {
+      "item": "Twilio SendGrid acquisition SEC 8-K exhibit and Sinch Pathwire completion release on GlobeNewswire both returned HTTP 403; the acquisitions are cited from Twilio, Sinch and Thoma Bravo pages instead.",
+      "kind": "blocked",
+      "searched": [
+        "https://www.sec.gov/Archives/edgar/data/1447669/000110465919005275/a19-3826_1ex99d1.htm",
+        "https://www.globenewswire.com/fr/news-release/2021/12/07/2347638/0/en/Sinch-completes-the-acquisition-of-Pathwire.html"
+      ]
+    },
+    {
+      "item": "Y Combinator Winter 2023 batchmates of Resend in email: none identified. Loops (YC Winter 2022) is the email-sending company found on YC, in a different batch. Count of W23 email batchmates found: 0.",
+      "kind": "not-found",
+      "searched": [
+        "https://www.ycombinator.com/companies/resend",
+        "https://www.ycombinator.com/companies/loops",
+        "https://www.ycombinator.com/companies/plunk (404)"
+      ]
+    },
+    {
+      "item": "Bird (formerly MessageBird) serves sparkpost.com and publishes a Resend comparison page; the SparkPost acquisition was not verified from a primary page, so Bird was not placed in a ring.",
+      "kind": "not-found",
+      "searched": [
+        "https://www.sparkpost.com/",
+        "https://bird.com/products/email/vs/resend.md"
+      ]
+    },
+    {
+      "item": "Azure Communication Services: its own meta description names APIs, SMS and video and does not name email, so it was not placed in ring 2.",
+      "kind": "not-checkable",
+      "searched": [
+        "https://azure.microsoft.com/en-us/products/communication-services/"
+      ]
+    },
+    {
+      "item": "Funding for ring 1 and ring 2 competitors other than Courier was not checked from a verifiable page (Postmark, SendGrid and Mailgun are acquired subsidiaries; Lettermint, Sweego, Plunk, Mailtrap, MailerSend not checked).",
+      "kind": "not-found",
+      "searched": [
+        "web search: Loops.so raises funding round",
+        "web search: Courier raises Series B"
+      ]
+    },
+    {
+      "item": "Local-language search result record. German search (E-Mail API für Entwickler transaktionale E-Mails EU Server Anbieter) surfaced Brevo, Mailjet, Mailgun DE pages, Lettermint, Scaleway TEM, rapidmail, Sweego, EmailConnect, EmailLabs via european-alternatives.eu and europeanpurpose.com. French search (API email transactionnel pour développeurs hébergé en France) surfaced Mailjet, Scaleway TEM, Brevo, Sweego, EngageLab. EmailConnect (inbound email parsing to webhooks) was not placed.",
+      "kind": "not-checkable",
+      "searched": [
+        "https://european-alternatives.eu/de/kategorie/transaktions-e-mail-dienste",
+        "https://europeanpurpose.com/de/kategorie/europaeische-transaktions-e-mail-dienste",
+        "https://digitiz.fr/meilleures-api-mcp-email/"
+      ]
+    }
+  ]
+}

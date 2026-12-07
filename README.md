@@ -1,101 +1,145 @@
 # deal-scan
 
-Two Claude skills for desk research on one startup deal.
+**A free due-diligence research bot for Claude.** Name a startup and get back a research
+brief built from public sources, with a link on every line. It does not give opinions:
+no scores, no verdicts, no "invest / pass". It shows you what the sources say, where they
+disagree, and what it could not find.
 
-| Skill | What it does | Needs |
+Made by [Fish Network](https://fishnetwork.co) — customisable private asset investment
+infrastructure.
+
+| Skill | What you get | Runs on |
 |---|---|---|
-| `deal-scan-lite` | A quick web-search brief — team, what they do, how big the field is, whether they have raised, who else works in it. A link on every line, no setup, one pass. | Anywhere |
-| `deal-scan` | The full version: four researchers in parallel, every quote verified against the live page by script, ten-rule gate, three competitor rings. | Claude Code |
+| `deal-scan-lite` | A quick brief: who the team is, what the company does, how big the field is, whether it has raised, and who else works in it. A link on every line. About 15 minutes, no setup. | claude.ai, Claude Desktop, Claude Code |
+| `deal-scan` | The full dossier: four researchers work in parallel, every quotation is checked against the live page by a script, and the result passes an eleven-rule gate before you see it. | Claude Code |
 
-`deal-scan` dispatches subagents, so it needs Claude Code. On claude.ai or Desktop, use
-`deal-scan-lite`.
+## What you get, in 30 seconds
 
-## deal-scan
+From a real run of `deal-scan` on Resend, 7 December 2026 (full output in
+[`skills/deal-scan/samples/resend.dossier.md`](skills/deal-scan/samples/resend.dossier.md)):
 
-It collects market, competitor, geography, company-existence and founder information for
-a single company and returns a dossier in which **every line carries a verbatim quote and
-a live URL**. It renders no verdicts: where two sources disagree, both are shown and
-neither is resolved, and a request for a judgement gets a fixed refusal.
+**Deal scan: Resend** · 7 Dec 2026 · 108 findings · 275 sources, every quotation checked against the live page
 
-    dossier.md     the readable document
-    findings.json  the same content structured, one record per claim
-    gaps.md        what could not be resolved, and where it was looked for
+| Section | Findings | Sources |
+|---|---:|---:|
+| Operating scope | 2 | 5 |
+| Identity and filings | 9 | 12 |
+| Funding history | 10 | 24 |
+| People | 26 | 86 |
+| Product and traction | 22 | 53 |
+| Market | 9 | 19 |
+| Competitors (ring 1: 8 · ring 2: 8 · ring 3: 5) | 21 | 65 |
+| Digital footprint | 9 | 11 |
 
-## Install for Claude Code
+**Where sources disagree:** 14 findings · **Looked for and not resolved:** 39 items (12 blocked, 8 not-checkable, 19 not-found)
 
-    /plugin marketplace add <github-user>/deal-scan-skill
+A finding, as it appears in the dossier:
+
+**Resend announced an $18M Series A led by Andreessen Horowitz; a16z's own post dated 4 Dec 2024 states it led the Series A and joined the board.**  
+`primary-third` · `primary-self`
+
+> “Resend just raised an $18M Series A led by Andreessen Horowitz.” — [resend.com](https://resend.com/blog/series-a)
+>
+> “We are excited to lead their series A and join the board of Resend.” — [a16z.com](https://a16z.com/announcement/investing-in-resend/)
+
+And one where the sources disagree, shown side by side and left unresolved:
+
+**The seed round date differs by source: Resend's handbook and Sacra date it April 2023; the Resend blog post and TechCrunch article are dated July 2023.**  
+`primary-self` · `aggregator`
+
+> “Apr 2023: $3m seed round” — [resend.com](https://resend.com/handbook/company/how-we-got-here)
+>
+> “raised a $3 million seed round in April 2023, announced in July” — [sacra.com](https://sacra.com/c/resend/)
+
+Every finding is a statement, the exact words of its source, and a link. The tag says
+what kind of source it is: `primary-self` means the company said it (which shows it was
+said, not that it is true), `primary-third` means a counterparty such as an investor or
+customer said it, `registry` means an official body recorded it.
+
+## Install
+
+### Claude Code
+
+    /plugin marketplace add alexn1223/deal-scan-skill
     /plugin install deal-scan@deal-scan-skill
 
-## Install for claude.ai or Claude Desktop
+Both skills install together. Then:
 
-Zip the skill folder and upload it in Settings → Capabilities → Skills.
+    use deal-scan on resend.com
+    use deal-scan-lite on mintlify.com
 
-    cd skills && zip -qr deal-scan.zip deal-scan && zip -qr deal-scan-lite.zip deal-scan-lite
+### claude.ai or Claude Desktop
 
-## Dependencies
+Use `deal-scan-lite` (the full `deal-scan` needs Claude Code, because it runs subagents
+and Python scripts). Build the zip:
 
-None. Standard library only.
+    git clone https://github.com/alexn1223/deal-scan-skill
+    cd deal-scan-skill/skills
+    zip -qr deal-scan-lite.zip deal-scan-lite -x '*.DS_Store'
 
-## Using it
+Then upload `deal-scan-lite.zip` in **Settings → Capabilities → Skills** (code execution
+must be on), and ask: `use deal-scan-lite on <company>`.
 
-Name the skill and give it at least one identifier — a company name, a URL, or a contract
-address:
+## How a run goes
 
-    use deal-scan on acme.io
+1. **Scope.** The skill reads the company's own site and tells you the field it thinks the
+   company is in and the countries its customers are in. Correct either one — a wrong
+   field sends the competitor search in the wrong direction.
+2. **Research.** `deal-scan-lite` works through four questions in one pass. `deal-scan`
+   sends four researchers at once: company and filings, people, product and market, and
+   competitors (in three rings: doing the same thing, chasing the same customer, working
+   in the same field — including a search in the local language of each country).
+3. **Output.** `deal-scan` writes three files to `deal-scan/<company>/`:
 
-The run has three steps. First the skill fixes a **scope** — the field the company is in
-and the countries its customers are in — and reads both back for you to correct, because
-a wrong field sends every researcher after the wrong competitors. Then **four researchers
-work at once** on disjoint ground: company and filings, people, product and market, and
-competitors. Then the results are merged and put through a nine-rule gate.
-
-Each researcher verifies its own quotations before reporting, so a paraphrase is caught
-by the agent that wrote it rather than surviving into the dossier.
+       dossier.md     the readable document, with an "At a glance" summary at the top
+       findings.json  the same content structured, one record per claim
+       gaps.md        what could not be found, and where it was looked for
 
 Afterwards, name an area to go deeper: `more on competitors`, `more on the founders`.
 
-Competitors come back as three rings — is anyone doing the same thing, is anyone
-competing for the same customer, is anyone in the same field — each with its own count.
-An empty third ring fails the run, because every field has other people working in it and
-an empty one means the field was drawn wrongly.
-
-Two bundled samples run end to end without supplying anything of your own — one equity
-deal and one web3 deal, both with their verification results recorded:
-
-    python3 skills/deal-scan/scripts/fetch_verify.py \
-        --findings skills/deal-scan/samples/obriy-ai.findings.json
-
-    python3 skills/deal-scan/scripts/validate_output.py \
-        --findings skills/deal-scan/samples/angstrom.findings.json \
-        --dossier  skills/deal-scan/samples/angstrom.dossier.md \
-        --gaps     skills/deal-scan/samples/angstrom.gaps.md
-
-## How it decides what may ship
-
-Two scripts stand between the model and the output.
-
-`fetch_verify.py` re-fetches every cited URL and asserts the quoted string is actually
-there. Each researcher runs it over its own findings before returning, and the
-orchestrator re-checks the result. It control-probes each host with a deliberately random path first, because a
-single-page app answers HTTP 200 for URLs that do not exist and ships its own "not found"
-text inside every page bundle — so neither the status code nor a content marker can be
-trusted. It separates `blocked` from `not-found`, because bot protection is not absence
-of information. It matches against raw bytes, and it handles JSON and markup differently,
-because stripping tags from an explorer response full of source code destroys the content
-being checked.
-
-`validate_output.py` enforces eight rules: every claim sourced, every source classed and
-timestamped, every source verified, both ban lists clear of skill-authored text, a
-populated gaps file, every dossier quotation traceable to `findings.json`, and the
-disclaimer present. Quotations are exempt from the ban lists — a source may say anything,
-and quoting it is reporting, not asserting.
-
-A run that fails either script does not ship.
-
 ## What it will not do
 
-Tell you whether to invest, whether the team is strong, whether the valuation is fair, or
-whether anything is a red flag. It offers to find more sources instead.
+It will not tell you whether to invest, whether the team is strong, whether the valuation
+is fair, or whether anything is a red flag. Ask, and it says it has no basis for an
+opinion and offers to find more sources instead.
 
 This is desk research from public sources at one moment in time. It is not legal due
-diligence, not an audit, not a background check, and not advice.
+diligence, not an audit, not a background check, and not investment advice.
+
+## How the full version decides what may ship
+
+Three standard-library Python scripts sit between the model and the output. No
+dependencies.
+
+- `fetch_verify.py` re-fetches every cited URL and checks the quoted words are actually
+  on the page. It probes each site with a random path first, because many sites answer
+  "200 OK" for pages that do not exist. It separates `blocked` (bot wall, paywall, login)
+  from `not-found`, because a page you could not reach is not missing information.
+- `render_dossier.py` writes the dossier from `findings.json`, so the readable document
+  can never say something the structured record does not.
+- `validate_output.py` is the gate. Eleven rules: every claim sourced, every source
+  classed, timestamped and verified, no verdict or hedge words in the skill's own text
+  (quotations are exempt — a source may say anything), a populated gaps file, every
+  quotation traceable, the disclaimer present, competitor rings well formed, and the
+  credit line in its one place. A run that fails does not ship.
+
+Bundled samples, each with its verification results recorded:
+
+    python3 skills/deal-scan/scripts/validate_output.py \
+        --findings skills/deal-scan/samples/resend.findings.json \
+        --dossier  skills/deal-scan/samples/resend.dossier.md \
+        --gaps     skills/deal-scan/samples/resend.gaps.md
+
+Samples are snapshots: pages change, so re-running `fetch_verify.py` on an old sample will
+report some quotes as no longer found. That is the check working.
+
+Tests (offline, standard library):
+
+    python3 -m unittest discover tests
+
+## About
+
+deal-scan is a free skill from [Fish Network](https://fishnetwork.co). Each brief and
+dossier ends with a one-line credit. If you tell it you are running a fund, syndicate or
+SPV, it may add one sentence about what Fish Network builds — once, after the research,
+never inside it. Ask it not to and it won't.

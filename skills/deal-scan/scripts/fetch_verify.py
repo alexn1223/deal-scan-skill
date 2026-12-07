@@ -90,6 +90,19 @@ def normalise(raw, markup=True):
     return _WS.sub(" ", text).strip()
 
 
+# Typographic quote marks only. A page that prints "Company’s" and a quote copied as
+# "Company's" are the same words; browse tools and editors swap one for the other,
+# and in testing a quote that was on the page came back quote-not-found for this
+# alone. Nothing else is folded: letters, digits, dashes and spacing stay exact.
+_FOLD = str.maketrans({"\u2018": "'", "\u2019": "'", "\u201a": "'", "\u201b": "'",
+                       "\u2032": "'", "\u201c": '"', "\u201d": '"', "\u201e": '"',
+                       "\u201f": '"', "\u2033": '"'})
+
+
+def fold(text):
+    return text.translate(_FOLD)
+
+
 def fetch(url):
     """Return (status, text, error). Never raises."""
     req = urllib.request.Request(url, headers={
@@ -190,8 +203,8 @@ def verify_source(src, cache):
         return {"outcome": "soft-404", "status": status,
                 "detail": f"byte-identical to control probe ({fp['len']} chars)"}
 
-    page = normalise(text, markup)
-    want = _WS.sub(" ", html.unescape(quote) if markup else quote).strip()
+    page = fold(normalise(text, markup))
+    want = fold(_WS.sub(" ", html.unescape(quote) if markup else quote).strip())
     if want.lower() in page.lower():
         result = {"outcome": "verified", "status": status, "chars": fp["len"],
                   "body": "markup" if markup else "data"}

@@ -80,7 +80,7 @@ placeholder left in it is a brief that researches the wrong company.
 > privacy policy or imprint page often names the real entity when nothing else does.
 > Registration number, incorporation date, status, registered address, officers and
 > directors, share-issuance filings. Registry per jurisdiction is in
-> `references/registries.md`; reach registries by direct fetch, since search engines
+> `{skill_dir}/references/registries.md`; reach registries by direct fetch, since search engines
 > under-serve them. VAT validity, trademarks. Where a jurisdiction has no free public
 > registry — Cayman, BVI, Seychelles, Singapore, Delaware in part — record
 > `not-checkable`, which is a statement about the registry and never about the company.
@@ -98,7 +98,7 @@ placeholder left in it is a brief that researches the wrong company.
 > did list.
 >
 > **If the deal has a token, contract or chain**, also run the on-chain block per
-> `references/web3-sources.md`. Keep the three addresses apart — the contract, its
+> `{skill_dir}/references/web3-sources.md`. Keep the three addresses apart — the contract, its
 > creator, and the account that sent the creation transaction are routinely three
 > different things. Record `is_verified` and `is_fully_verified` separately; they can
 > disagree. An audit is a named firm, a date, a scope and a linked report; nothing weaker
@@ -191,4 +191,6 @@ placeholder left in it is a brief that researches the wrong company.
 > Size is a cited number, never a label — "raised $340M, per Crunchbase", not "the
 > largest". A published market-share figure is quoted with the firm that published it
 > named. Also return who exists in the field and the countries that the target does not
-> mention anywhere, and any recent acquisitions or shutdowns in the category.
+> mention anywhere, and any recent acquisitions or shutdowns in the category. An
+> acquisition or shutdown places no competitor in a ring, so return it with
+> `"block": "market"` and no `ring`; the gate fails any `competitors` claim without one.

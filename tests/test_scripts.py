@@ -41,6 +41,8 @@ PAGES = {
                         "</script></head><body>Acme was founded in 2021.</body></html>"),
     "/wall": (200, "<html><body>Just a moment... checking your browser</body></html>"),
     "/forbidden": (403, "<html><body>Forbidden</body></html>"),
+    "/curly": (200, "<html><body><p>UMAEF is the Company\u2019s first investor, "
+                    "called \u201cthe anchor\u201d.</p></body></html>"),
 }
 
 
@@ -88,6 +90,15 @@ class FetchVerify(unittest.TestCase):
 
     def test_403_is_blocked(self):
         self.assertEqual(self.outcome("/forbidden", "anything at all here"), "blocked")
+
+    def test_straight_quote_matches_curly_on_page(self):
+        # Regression: a quote copied with ' failed against a page printing \u2019.
+        self.assertEqual(self.outcome("/curly", "the Company's first investor"), "verified")
+        self.assertEqual(self.outcome("/curly", 'called "the anchor"'), "verified")
+
+    def test_folding_does_not_loosen_words(self):
+        self.assertEqual(self.outcome("/curly", "the Company's second investor"),
+                         "quote-not-found")
 
     def test_404_is_not_found(self):
         self.assertEqual(self.outcome("/missing-page", "anything at all here"), "not-found")
@@ -159,6 +170,29 @@ class RenderAndGate(unittest.TestCase):
         self.assertEqual(r.returncode, 1)
         self.assertIn("R11", r.stdout)
 
+    def test_unringed_competitor_fails_r9_and_market_block_passes(self):
+        # A category acquisition returned under `competitors` with no ring failed the
+        # gate in a live run; the competitors brief now routes such items to `market`.
+        src = os.path.join(SAMPLES, "occam-industries.findings.json")
+        with open(src, encoding="utf-8") as fh:
+            doc = json.load(fh)
+        donor = next(c for c in doc["claims"] if c["block"] == "competitors")
+        event = dict(donor, id="acq-1")
+        event.pop("ring", None)
+        for block, code in (("competitors", 1), ("market", 0)):
+            with self.subTest(block=block):
+                doc2 = dict(doc, claims=doc["claims"] + [dict(event, block=block)])
+                f = os.path.join(self.tmp, "f.json")
+                with open(f, "w", encoding="utf-8") as fh:
+                    json.dump(doc2, fh)
+                d = os.path.join(self.tmp, "dossier.md")
+                g = os.path.join(self.tmp, "gaps.md")
+                run_script("render_dossier.py", "--findings", f, "--dossier", d, "--gaps", g)
+                r = self.gate(f, d, g)
+                self.assertEqual(r.returncode, code, r.stdout)
+                if code:
+                    self.assertIn("R9", r.stdout)
+
     def test_missing_credit_fails_r11(self):
         f, d, g = self.rendered("obriy-ai")
         with open(d, encoding="utf-8") as fh:
@@ -199,3 +233,19 @@ class RenderAndGate(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BriefPaths(unittest.TestCase):
+    """A researcher has none of the conversation and runs in the user's directory, so
+    every file a brief points at must be reachable from the brief alone."""
+
+    def test_brief_paths_are_absolute_via_skill_dir(self):
+        import re
+        path = os.path.join(SKILL, "references", "agent-briefs.md")
+        with open(path, encoding="utf-8") as fh:
+            briefs = [line for line in fh if line.startswith(">")]
+        for line in briefs:
+            for m in re.finditer(r"(\S*)((?:references|scripts|schema)/[\w.-]+)", line):
+                with self.subTest(ref=m.group(0)):
+                    self.assertTrue(m.group(1).endswith("{skill_dir}/"),
+                                    f"brief points at {m.group(0)!r} without {{skill_dir}}")

@@ -143,3 +143,7 @@ deal-scan is a free skill from [Fish Network](https://fishnetwork.co). Each brie
 dossier ends with a one-line credit. If you tell it you are running a fund, syndicate or
 SPV, it may add one sentence about what Fish Network builds — once, after the research,
 never inside it. Ask it not to and it won't.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

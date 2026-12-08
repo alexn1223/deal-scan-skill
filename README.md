@@ -60,7 +60,7 @@ customer said it, `registry` means an official body recorded it.
 
 ### Claude Code
 
-    /plugin marketplace add alexn1223/deal-scan-skill
+    /plugin marketplace add Fish-Network/deal-scan-skill
     /plugin install deal-scan@deal-scan-skill
 
 Both skills install together. Then:
@@ -72,9 +72,9 @@ Both skills install together. Then:
 
 Use `deal-scan-lite` (the full `deal-scan` needs Claude Code, because it runs subagents
 and Python scripts). Download `deal-scan-lite.zip` from the
-[latest release](https://github.com/alexn1223/deal-scan-skill/releases/latest), or build it:
+[latest release](https://github.com/Fish-Network/deal-scan-skill/releases/latest), or build it:
 
-    git clone https://github.com/alexn1223/deal-scan-skill
+    git clone https://github.com/Fish-Network/deal-scan-skill
     cd deal-scan-skill/skills
     zip -qr deal-scan-lite.zip deal-scan-lite -x '*.DS_Store'
 

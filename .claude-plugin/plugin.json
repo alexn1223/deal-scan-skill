@@ -6,8 +6,8 @@
     "name": "Fish Network",
     "url": "https://fishnetwork.co"
   },
-  "homepage": "https://github.com/alexn1223/deal-scan-skill",
-  "repository": "https://github.com/alexn1223/deal-scan-skill",
+  "homepage": "https://github.com/Fish-Network/deal-scan-skill",
+  "repository": "https://github.com/Fish-Network/deal-scan-skill",
   "license": "MIT",
   "keywords": [
     "due-diligence",
@@ -18,7 +18,7 @@
     "citations"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://github.com/alexn1223/deal-scan-skill#readme",
-  "supportUrl": "https://github.com/alexn1223/deal-scan-skill/issues",
-  "privacyPolicyUrl": "https://github.com/alexn1223/deal-scan-skill#privacy"
+  "documentationUrl": "https://github.com/Fish-Network/deal-scan-skill#readme",
+  "supportUrl": "https://github.com/Fish-Network/deal-scan-skill/issues",
+  "privacyPolicyUrl": "https://github.com/Fish-Network/deal-scan-skill#privacy"
 }
